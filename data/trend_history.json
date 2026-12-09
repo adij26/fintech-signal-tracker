@@ -180,5 +180,18 @@
   "Real-time payments": 0,
   "Regulation": 5,
   "Stablecoins": 0
+ },
+ "2026-12-09": {
+  "AI in finance": 0,
+  "Agentic AI": 7,
+  "Close & FP&A automation": 1,
+  "Embedded finance": 0,
+  "Fraud & risk": 2,
+  "Funding rounds": 42,
+  "IPOs": 50,
+  "M&A": 3,
+  "Real-time payments": 1,
+  "Regulation": 6,
+  "Stablecoins": 0
  }
 }
