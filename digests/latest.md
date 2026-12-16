@@ -1,9 +1,9 @@
-# Fintech & OCFO Signals: Tuesday, December 15, 2026
+# Fintech & OCFO Signals: Wednesday, December 16, 2026
 
 ## At a glance
 
 - **20** fintech-related IPO filings in the last 30 days, most recently **BEHNEH Ltd** (2026-12-04).
-- Biggest 5-day move up: **Affirm** ▲1.9%; down: **Circle** ▼11.6%.
+- Biggest 5-day move up: **Affirm** ▲3.2%; down: **Coinbase** ▼18.4%.
 
 ## 🚀 IPO signals
 
@@ -34,100 +34,100 @@ S-1 / F-1 registration statements filed in the last 30 days that mention fintech
 
 ## 📈 Market
 
-Benchmarks: S&P 500 (SPY) ▼0.5% today, ▼8.0% 1M · Global X FinTech ETF ▼1.8% today, ▼13.4% 1M
+Benchmarks: S&P 500 (SPY) ▲0.3% today, ▼6.7% 1M · Global X FinTech ETF ▼1.0% today, ▼12.5% 1M
 
 | Group | Avg 1M | vs S&P 500 (SPY) |
 |---|---:|---:|
-| Office of the CFO software | ▼8.9% | -0.9 pts |
-| Payments & lending | ▼11.0% | -3.0 pts |
-| Crypto & trading | ▼22.6% | -14.6 pts |
-| Recent fintech IPOs | ▼9.6% | -1.6 pts |
+| Office of the CFO software | ▼10.8% | -4.1 pts |
+| Payments & lending | ▼10.4% | -3.8 pts |
+| Crypto & trading | ▼19.0% | -12.3 pts |
+| Recent fintech IPOs | ▼9.2% | -2.5 pts |
 
 **Office of the CFO software**
 
 | Ticker | Company | Price | 1D | 5D | 1M | Off high |
 |---|---|---:|---:|---:|---:|---:|
-| INTU | Intuit | 270.87 | ▼1.9% | ▼4.3% | ▼20.7% | ▼60.0% |
-| WDAY | Workday | 160.34 | ▼1.7% | ▼9.1% | ▼18.4% | ▼27.4% |
-| BILL | BILL Holdings | 61.74 | ▲0.1% | ▼0.4% | ▲13.3% | ▼6.5% |
-| BL | BlackLine | 24.36 | ▼1.5% | ▼7.9% | ▼17.5% | ▼58.2% |
-| ADP | ADP | 303.57 | ▼1.6% | ▼5.6% | ▼2.0% | ▼5.7% |
-| PAYX | Paychex | 106.58 | ▼2.5% | ▼8.0% | ▼7.9% | ▼16.3% |
+| INTU | Intuit | 266.59 | ▼2.4% | ▼6.3% | ▼22.9% | ▼60.6% |
+| WDAY | Workday | 158.22 | ▼1.9% | ▼8.1% | ▼18.5% | ▼28.3% |
+| BILL | BILL Holdings | 61.81 | ▲0.2% | ▼0.2% | ▲7.2% | ▼6.4% |
+| BL | BlackLine | 24.31 | ▲2.3% | ▼5.3% | ▼14.5% | ▼58.3% |
+| ADP | ADP | 296.61 | ▼1.4% | ▼7.8% | ▼5.4% | ▼7.8% |
+| PAYX | Paychex | 104.84 | ▼1.4% | ▼9.2% | ▼11.0% | ▼17.7% |
 
 **Payments & lending**
 
 | Ticker | Company | Price | 1D | 5D | 1M | Off high |
 |---|---|---:|---:|---:|---:|---:|
-| PYPL | PayPal | 53.67 | ▼1.3% | ▼6.0% | ▼9.5% | ▼13.9% |
-| XYZ | Block | 72.79 | ▼0.8% | ▼6.5% | ▼13.9% | ▼17.8% |
-| AFRM | Affirm | 64.69 | ▲0.1% | ▲1.9% | ▼0.7% | ▼24.6% |
-| SOFI | SoFi | 12.23 | ▼1.7% | ▼6.5% | ▼20.6% | ▼58.2% |
-| TOST | Toast | 31.17 | ▼3.9% | ▼10.3% | ▼10.1% | ▼16.4% |
+| PYPL | PayPal | 52.64 | ▼0.8% | ▼7.3% | ▼10.5% | ▼15.5% |
+| XYZ | Block | 72.15 | ▼0.0% | ▼6.9% | ▼13.0% | ▼18.5% |
+| AFRM | Affirm | 64.39 | ▲0.1% | ▲3.2% | ▲2.7% | ▼24.9% |
+| SOFI | SoFi | 11.97 | ▼0.6% | ▼10.2% | ▼19.4% | ▼59.1% |
+| TOST | Toast | 30.85 | ▼0.7% | ▼12.1% | ▼11.9% | ▼17.2% |
 
 **Crypto & trading**
 
 | Ticker | Company | Price | 1D | 5D | 1M | Off high |
 |---|---|---:|---:|---:|---:|---:|
-| COIN | Coinbase | 91.03 | ▼3.9% | ▼7.7% | ▼28.7% | ▼64.4% |
-| HOOD | Robinhood | 65.02 | ▼2.9% | ▼6.3% | ▼16.5% | ▼47.9% |
+| COIN | Coinbase | 87.64 | ▼3.0% | ▼18.4% | ▼26.9% | ▼65.8% |
+| HOOD | Robinhood | 64.03 | ▲0.2% | ▼13.9% | ▼11.1% | ▼48.7% |
 
 **Recent fintech IPOs**
 
 | Ticker | Company | Price | 1D | 5D | 1M | Off high |
 |---|---|---:|---:|---:|---:|---:|
-| CRCL | Circle | 41.04 | ▼5.3% | ▼11.6% | ▼34.0% | ▼69.1% |
-| CHYM | Chime | 33.66 | ▲0.1% | ▼6.9% | ▲0.3% | ▼8.4% |
-| KLAR | Klarna | 14.48 | ▼1.8% | ▼0.1% | ▲5.0% | ▼53.9% |
+| CRCL | Circle | 40.18 | ▼1.4% | ▼17.6% | ▼30.3% | ▼69.8% |
+| CHYM | Chime | 32.89 | ▼1.4% | ▼10.5% | ▼4.1% | ▼10.5% |
+| KLAR | Klarna | 14.55 | ▼1.0% | ▼3.7% | ▲6.8% | ▼53.7% |
 
 ## 🔥 Trends in the headlines
 
 | Topic | Mentions today | Recent avg | Signal |
 |---|---:|---:|---|
-| IPOs | 15 | 27.8 | → steady |
-| Regulation | 2 | 3.5 | → steady |
-| AI in finance | 1 | 0.3 | → steady |
-| Stablecoins | 1 | 0.1 | → steady |
-| Close & FP&A automation | 1 | 0.2 | → steady |
-| Funding rounds | 10 | 21.9 | ❄️ cooling |
-| Agentic AI | 1 | 3.3 | ❄️ cooling |
-| M&A | 1 | 2 | ❄️ cooling |
+| Funding rounds | 28 | 21.3 | → steady |
+| IPOs | 15 | 27.1 | → steady |
+| Regulation | 3 | 3.4 | → steady |
+| AI in finance | 2 | 0.4 | → steady |
+| M&A | 2 | 1.9 | → steady |
+| Stablecoins | 1 | 0.2 | → steady |
+| Close & FP&A automation | 1 | 0.3 | → steady |
+| Fraud & risk | 1 | 0.9 | → steady |
+| Agentic AI | 0 | 3.2 | ❄️ cooling |
 | Embedded finance | 0 | 0.1 | · quiet |
 | Real-time payments | 0 | 0.4 | · quiet |
-| Fraud & risk | 0 | 1 | · quiet |
 
 ## 📰 Headlines
 
-- [Chime names Intuit finance executive Adam Meister as permanent CFO](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHl6ak0wSXBvV0UzUWlsbXl2RUg1RTZROFM5QnlzaGtCNlJGLTFzcUJ6bWhOZURtYzAyWDF0X3F1ODQyTldhbTN2bVdFd0NaLVVFZl85SnZKczItbTlnazRXZUxXWUZTdlVCYUw3ZDBNdG5xM2N6TnV4V2xzODlGQWpXQ0ZETjR5dTV6Y3Jzd01WN3A0Zm90UGRB?oc=5): MLQ.ai · 2026-12-15
-- [How to manage runaway AI spending](https://news.google.com/rss/articles/CBMidEFVX3lxTE95RW1QUTJSTWd2Vk1ta09OUUlUSHpUWXJuR3pVMXh4bDdiREE1SDZ3UkNidEdQbEU5R1cxclhVY1N1NmxlTlJ6Vy1BZWF2MXlERkh4bzZoTUtDR2QyUWRUQUwyUEVScDAxeDQtQm1wZm52U0RP?oc=5): CFO.com · 2026-12-15
-- [DE-SIGN Capital: Funding Rounds and Investments](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWnRqcmJINjBBcy1jMzdQaDZmTEk3WmYxZFdiTmlLVzVVY3JlaktoLVRMSEwxcGZGY2tBZnBPalpYN1lJQThfWGpfNjhkR0xQekthcE9IUHZKZno1SVk4?oc=5): CryptoRank · 2026-12-15
-- [CFO AI Leverage Report: AI Budgets, ROI and Finance Sign-Off](https://news.google.com/rss/articles/CBMiygFBVV95cUxNcWIxYVB1cURWRUlUM2xPWUU1RUM5SlJCcUlTdFYyZVlITFFQMTRoQ0VZc2RYaUtiN1hsNFJFTWpUcjgzeGZLN2V2RzJsd1J6SEdIaWhwbWYwenF3RUVoN2xLLW5XakVPejlBY2Y5SDVESnYyYjV6YUtDeURZQ1ZlTjR6enotMGszamU5Tk5UZ2R3OGlrMkJLa2JuZVVUeE5neHpRMnVuT0dudV9yZXlQOC15bEZyMEZvZVlCN1ZHS0RYTEtWbDIwRVpR?oc=5): Superpower Daily · 2026-12-15
-- [Italian Fintech Sibill Raises €25.6 Million for AI Accounting](https://news.google.com/rss/articles/CBMia0FVX3lxTE5KQkxWaWRSdDdjY1VRcXIxMnRUTXFQUjJ3VVJfNWtCdUpmZFFybUlxT09mRVRXYzRjOXNZdEROa3NyU0lzWEg5Ylh1MVhhUjhHWEV6V1JUcFJaMTR2N3drRS1KZW12dVJybmw4?oc=5): www.trendingtopics.eu · 2026-12-15 · _Funding rounds_
-- [Federal agencies apply existing laws to corporate AI risks](https://www.cfodive.com/news/federal-agencies-existing-laws-address-corporate-ai-risks/877330/): CFO Dive · 2026-12-15 · _Regulation_
-- [Fifth Third adds free tax filing to deepen customer ties](https://www.bankingdive.com/news/fifth-third-adds-free-tax-filing-april/877315/): Banking Dive · 2026-12-15
-- [RBI’s voluntary AI guidance leaves room for banks to set safeguards](https://news.google.com/rss/articles/CBMingFBVV95cUxNUkQta3Jkc1Izb09HY21KcFhGOVd4bnN3UXBsNGpxLXZBOEZva3J2VUtLUEkxandyczFzU1piaWxwSE9tM0pGbGEyZWpGNU5HMnFsMTBSbkluTG9CcDZIVndfRXBldE5YVjZzOWttU08zT2tURjdOckZDQUdsSkdITzlJb2ZoeVlGd0EtT1J2TFJVVy1xeExDZ1J0dk43dw?oc=5): Elets BFSI · 2026-12-15
-- [Fed bans ex-Bank of Hawaii, Frost Bank employees](https://www.bankingdive.com/news/fed-bans-ex-bank-hawaii-frost-bank-employees/877271/): Banking Dive · 2026-12-15
-- [Company CFO Appointment Followed 101 Days as Finance Incharge](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbUtaQUdETndXWkJFTnBQTEZyV2gxRTExdTNSZ1J4QV9rR1I2ZW1aX2lYYW9vbE5ueWZNREtndU1xTmF1dTNLMko0TUJyR3hYV3NtREduQkFhWHltS1ZEM212SHpHbFdzN1pQX0RCVGw5UGtoX2tyeEQ3ZWt0dXllSnk2Z3NWeVFrTklMY0RIbGhkdC1iZEVPd19jOA?oc=5): Multibagg AI · 2026-12-15
-- [PhonePe’s profit turnaround: How AI, lower ESOP costs, leaner spending are reshaping its financials ahead of IPO launch](https://news.google.com/rss/articles/CBMigAJBVV95cUxOczhOUlpDUnVGbUs0ckpJR2UzQnRPSkYxMjlsS0NQaWZwbjl1c3ByZWRJLVRPTXlIbXlPTS16bjNZMUN3RnJNUUc4aXhkRk5zRGJrd1g0dHZVNjNxYV9TdlNsUV9wREIycnlSU0dqRnVNbm1rNGZoMWFrcFZsZUt2eDdVU1Ffc0NtTE81VjJ3NkFwVEVPVUNkTlg0anpYRFo0N3J5am4xUU40c1BaQzRpTDk3Ukl6NWdUNnVBNGJUZTViai1JZUtHUXgxMC0xclpWYVp5MDJEZkN4NWVURUNJaFFzejBSOF9TZUc5dWhXWlZqelZIcFJXZXFMaUVscnZB0gGGAkFVX3lxTE1aVmJDTnllbEV1LU9CdjZSeDVscHlNQ3c1ZmdPTFlFbW1KZGUzWHlFcU1hTUFGMUVCbk9Yd2hXQUp1eFdfREotNkFiWnhXNG1UNklyYlhnS0FpdU9vY3dFa0xhRTNhUXg3ZGdYdWtDNHA2MWpFQXhhMzUyVWVFUTdFZXlXN1h5LXNWU0xjVi1tYm9nc3F2NVNFMXhFa0YyOHZSd0lXWXFYcndwc3N0NXZ3ZG1YNjZUWm1wWThJa1paZmZUS1RWdWlOZkp1Y183UVFvS1FxZzVQeHVDZV9wR2s2OVdyZmR2bnB0aEkxWUVXOV91anBTenkwVWFKdFBGMDY2aHNkcmc?oc=5): Livemint · 2026-12-15 · _IPOs_
-- [Thakkers Group Appoints Mahesh Manghnani CFO After Resignation](https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0FLMnhMcHg3cEFvTHZRWTM3azlvcHhhNEY0d2pPMXlfa0xJT3RVd01EVXFqNGJDWlVfNXVRLWwzUFppNUszSkhQZ2FtZDhSVWVjUjFBa1J3LXFTbUx3TmFGN0pvXy1oMC1uMUU5NHZMQjFUMlNfa0wxM0VhTlktazQwZDhULUN1SlE?oc=5): Multibagg AI · 2026-12-15
-- [Egyptian fintech Bokra raises $7.4 million to expand investment products](https://news.google.com/rss/articles/CBMingFBVV95cUxNZG9fYUhPVHBKdmJ3M1NzUkdnbmJFcXpvYnI4U0dScW14Qk1YWk5vWV9TSERMcTI4WUxjTEkwM05YVkJxb3JjbGlrZnNxUUZtYWMyVDI5OUQ2UnJZbkN1YXN3a19RN3RvY3JxanZHZDVvNWQ0X0JKUF84X2RjdzJpNjFtUmdYUkNsbkhBZy1WaHRtMzFFbW1Ja2VQVG1NUQ?oc=5): Goa Chronicle · 2026-12-15 · _Funding rounds_
-- [Will AI decimate the FP&A function, or ‘democratize’ it?](https://news.google.com/rss/articles/CBMikAFBVV95cUxNOHJ1LVdvbGxVei1sbzlfWGgtWUNlRGRtUEpUdnJPMUNlNHNoVUFVb3NOcmNpRXMyN0RTYXNYdXJxTkRUb1NxSUw3TlFzdjdMN3VlemdQUnVyR0JpdlJDczJsMzhaSDB6b3ZpSERqanlYOVVfcTk1NnBSNVg5VHd1RG12V2tFVEhnOFQyT3I5Sk8?oc=5): CFO Brew · 2026-12-14 · _Close & FP&A automation_
-- [Tariffs aren’t going away anytime soon: KPMG trade chief](https://www.cfodive.com/news/tariffs-arent-going-away-near-term-kpmg-trade-chief/877311/): CFO Dive · 2026-12-14
-- [Mark Zuckerberg's powerful female boss](https://news.google.com/rss/articles/CBMickFVX3lxTFB6Ml9IeGIxWUZsUkszZXRqT20tVnlOYjJGLWM0alRVanJvNTQ3dHh6OFdrTVRyNDFaNVhDVlVYdloyVWNqajktV0NmSzY4SnE2ZzJzNU8wandjS2tfRWk2MXV0eDU4LXhwSEhMNjhMT0xTUQ?oc=5): Vietnam.vn · 2026-12-14
-- [UK FinTech Investment Falls 52% in Q3 2026 as Funding Shifts Toward Smaller Deals](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZk5qX2JsVzdoVWRMNTlfbUJDVDVHX0RlOXlYdHVudWtoSy0xZnlqMld5Y09wQzIwcDRiRFA3VGhpa18xWi1vcVo0dkQ3WktSZlNjMTFWd0VqVlV3Rkg5MXBvMl9Ddnd3WFZpRUJOS1hRYl80SmNSX3dudGkzb0pFWUt4bWlPMFpYT25UQzRyalhvVnBRUm5ybTlmRXdoOXVSZWtFeg?oc=5): Evotek JSC · 2026-12-14
-- [SEC cuts PCAOB budget by 3.4%](https://www.cfodive.com/news/sec-decreases-pcaob-budget-enforcement-ai-regulation/877286/): CFO Dive · 2026-12-14 · _Regulation_
-- [Plaid eyes early 2027 IPO - WSJ](https://news.google.com/rss/articles/CBMif0FVX3lxTE9FV092VzFPUlBVMHB0eVVRUU5WZlRmWG8zSHVTdXd5RXZidG1sVVVOeER1MHY0LUJuTDJvdE9PemxzelNHZklFSmdRM0Y5b0pLdWJsYk43bEJaZzJkWnlLR2NpOHlkaTNJcjVjS0wxQmEtVERZbnY5SVZrRVE0TTA?oc=5): Finextra Research · 2026-12-14 · _IPOs_
-- [Rocket Money to pay $27.5M over unwanted-subscription allegations](https://www.bankingdive.com/news/rocket-money-pay-27-million-unwanted-subscription-allegations-ftc/877204/): Banking Dive · 2026-12-14
-- [Ohio’s Civista continues acquisitive streak](https://www.bankingdive.com/news/civista-ohio-acquire-farmers-bank-milton-kentucky-indiana-33-million/877243/): Banking Dive · 2026-12-14
-- [Minnesota credit union to buy in-state bank](https://www.bankingdive.com/news/minnesota-credit-union-to-buy-in-state-bank/877237/): Banking Dive · 2026-12-14 · _M&A_
-- [Visa, Fiserv react to cyberthreats](https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/): Payments Dive · 2026-12-14
-- [Wells Fargo, Citi flag severance expectation for Q4](https://www.bankingdive.com/news/wells-fargo-citi-bofa-bank-headcount-severance-ai/877216/): Banking Dive · 2026-12-14
-- [Will payments flow on YouTube?](https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/): Payments Dive · 2026-12-14
+- [Smart Eye Appoints Viktor Siewertz as Chief Financial Officer](https://news.google.com/rss/articles/CBMixgFBVV95cUxPQUkxS1hKdExIT1k4eF9aUEwzQTJ5SVZfa1pnSVREYWx6bkoxNkFncTNROW5VdUFMeE5BcWxLTUwxY2xhb2ZlLXFNSkNKcVdFdzVWWG9GUUY2bXE4TnJOTWRnUmJiT3IzbjluRG43bVI5cHZIclY5OGhFRFBtZUZ5SzNxMU84eEN0d20yMjc0TXZJcEljLTBLTl9zOHhoY2VlSXBneEhSaWUyV0stWjE0WjF1aDRxTk9rTE1tUUtDYnhvSUlDNlE?oc=5): TradingView · 2026-12-16
+- [Teriyaki Madness CFO Shapes Next Chapter of Growth With Data-Heavy, AI Approach](https://news.google.com/rss/articles/CBMihAJBVV95cUxQVl9TazlXbnlURHhWQ1RpZUpIRW5rTmZ1WV9mMjRtOFhWLWxMZFRHYmhvOUlVS2cyOGhOSmxvOURKYzhCS2dfUTdtWVlNXzlQZkpyZmQySERnM3dkS0xvV0k3cWRrVnpqaW9GU1ZwNjIxYVpfOUlyV1dTSnRPUm5iN0locTJvTC1zOWdhNkRpUjRUUlViU21DMHFRb0dvNkpIT2t0OER2ZWt3REIydjE3aTBJYlJER2trbVVWMVNvZHNkdFhlcG5GSWtoTl9PQkFwTHQ3bGF3X1lTcmU2VE9xYmpVYXZoZkpEblF1Yl9Qb0U4Wk9sOUtBbDRWSnNhVlBJU1RmYg?oc=5): franchisetimes.com · 2026-12-16
+- [Perplexity hits USD 35 billion valuation with Nvidia backing](https://news.google.com/rss/articles/CBMirgFBVV95cUxPXzZISHRBX1Q2WktTU1J6b1JRd0Mwcm1FT3JaMWNZcDZId1pOcWZ3QnRyNWpFQlljQVdYZFVBVGxRU0RnVlNRcVlJZVNnSU9HMXFMMjkwdzN1MTdLdW00eUkydDRrTnFWb051QTlzS2ozQ2dlYmc0alY5WUdXd0g2aTJDUmZreXd5VFZEVk4tX0ZrdzFUdTlOalBhekZaUE40WUZGQWRDb3NlcHFsV1E?oc=5): The Paypers · 2026-12-16
+- [AI references mostly absent from earnings calls as costs outpace savings](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdjZBeExoYXhjZ2RHZEhqUGhIUG1GbUt4OVM1WV9RbzZBY2ViMGhMUWlEWGlaOGFsX2lsZHR5Y29xSVI1LUZHVlRWVFRmc1RRdW9LOGtId3BQZk9IVV9GTC1HakhzQVVtNmlfMWcyc2xUaE1sNXdTWV9rcGxQMXlnRVQ5b2FUN2JqNjBWSktja2ZVX19YZzg4cFBtZ1U0MExFRzlOVHNGT1c?oc=5): CFO.com · 2026-12-16
+- [Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWZ1ZGQ4eGVoN3I4QWp0NVlPazNTRXk2UVVqMC05UlpSamRjaXZ0Ry1YOXFYQzNEWGZBZ1VSa3dKQTE2d0l1dlVhWE94cWM1NkRnQkRSLTQ4dU02alR0aWlWb241TGZvaVJlNWZ5VWdueUQwMFdpZjRBUTB2SnRkTlp1MUlMNG1SQ2Z0Rl9Oa3ZtbWFSVzZVYkxyOEF1THJHeGQwa3FxX0Q5cUh2SG9tSHpsaXIwYk0yalpjdzE2dzM?oc=5): Sifted · 2026-12-16 · _Funding rounds_
+- [How in-house servers and AI automation are reshaping PhonePe's cost curve](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOGFWbkl3ZXRfaHhtbVRfa2FRYVI3WDVaTmtCN01wOXlwTTdOM2pZcVpkcGR3OHR5c3BPRUdMVzlxNkFCMXhlLTVhNkl2VGxMdmVUM3NVazg0WGZJcWhlbHFQMldIR2drbDFfZjdMNFBuazhsNDBncHV2MTlzYXZpMm95M3l1UXdRNEFkWA?oc=5): YourStory.com · 2026-12-16
+- [Plaid CFO on why AI giants are turning to its financial data network](https://news.google.com/rss/articles/CBMijgFBVV95cUxNeFBYVVh2Y3Y4SHlpVHVVRlJ5a2gxbE40UmtCU1I0Nk9ibEpoVi1rU2xvaUdOOWsxNWw3cVlXUERZLUptcFFMN09JckZjc3M3bzVvNlBlTm1ZMXBzbFphTzFvWTBoanN0V0JHSm50aUY2cGcxMk51czh0aFpmekhDZ2ZOQnhzUkJJcEFCU2tR?oc=5): Fortune · 2026-12-16
+- [Governance is paramount when AI touches this finance activity](https://news.google.com/rss/articles/CBMimAFBVV95cUxOT2RsZXVQV3NNUm9uaW0wY2VVVVVXbGdKTDVScHRpUFJNdzBuWkF2ZXJ5MmRSNmxsYTN4TDRGWnRxUmJNNWp1RXQtUXg2TkdEYUpoMk9QcGM0ZTZpRjhLY3hjWEpMZU1QRTQxdVJYLWk5REZHVE82SW1HOUtWbi1KMFlfWUtYMWc0T0tQM0RaTnlIMm92clcyMA?oc=5): CFO Brew · 2026-12-16
+- [Ramp raises $3 billion at a $78 billion valuation as revenue tops $2.5B](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYXlIbmFCS2Zvc1lteS13MzdSS1NlZWtOckNpX2ZyVWJVMnNJcWgzMDZCNkZpTmRoZEQxeWJhZjJWYXJQai1VbFVVdUNTa0pkTjh1ZjlUUC1DQnFKSm1pVkg0YVROQ3NrSWxkQkVwbkh0aW5Zc24xWmZGQkpVYjRlN3dMQk9yR05MaU43SmgxblFJOS1DTGtWUDU3N0NIX0dwR0FrU25kdXYyWHZE?oc=5): MLQ.ai · 2026-12-16 · _Funding rounds_
+- [Klarna pays $16M in FTC case](https://www.paymentsdive.com/news/klarna-pays-16m-in-ftc-case/885989/): Payments Dive · 2026-12-16
+- [Egyptian fintech Axis raises $34.5M Series A to rival telco wallets](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vX1hRZWZwUXlHd3d1YUItcDdHT2lldkJPWXdYRTVJRUVtM1Fld05HSmNkalcxcTktZ3FkblVCZXkzU1Zma19lMlNXNEFVcHd6MmpCX0pwQmlrQWk2?oc=5): Condia · 2026-12-16 · _Funding rounds_
+- [Egyptian fintech Axis raises $34.5 million to expand its digital financial services](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRlB4bjhwOUtGLU9veXVLZW12c1R5cWZxVjVCbzJnUlg3dUFsN2RJZ01sWU5nSEFWdHlEME1IQXhBa3V0MW1Mc2RYbEtmN2VXRm5rSTlJQTFxa0hQc1NQNlpibnJ5bFFpSzBCQ0JMRlBxeGQ0UkJlTlUtY2RlWHhHcTBlRXRQcmZKU0tOblluTGJTalVmbXFDYmsxRkxCbXNPTi1PRHJyeXBsbDlCMGhoX3EtNDkxRWh3SXpNeUxkaW9wSUo5VnhSc3ozdkVORHNEOFJDZGNR?oc=5): WEEX · 2026-12-16 · _Funding rounds_
+- [Amsterdam’s GoDutch raises over €12 million in Series A, including over €5 million crowdfunded in 24 hours](https://news.google.com/rss/articles/CBMi2AFBVV95cUxORVc3bXhwbXY4bU05cG1hVlo4MEktdVFiMFNLLWhxUU96QjhRSW05NFpPTFlTeHM2R1U0X2ZVNzdHUEYzaXkzRFZvVUVhaWNfRkg5ZktvdEtkNURyNjV5cW81M1ZwVjRDNW5NUzJJbUR0VmEzRnBTaUh0aXY4TzAxdWgzUktqNm5uWlYtei1jS21hQ3NzelNmVk85YzNwNWR6dmNWUXVyZDdCNUQ5M3lOaWxiNGp2Qm1WVDFwV0dpc2hVVjhFeFdESjFDN19iUlJQN2lVdlVuR20?oc=5): EU-Startups · 2026-12-16 · _Funding rounds_
+- [Sibill raises €25.6m to expand AI-powered financial tools for SMEs](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcUdDeG14QmNNUjNwX1M2OWQ5czVUNUZDblU5bGotS3Q3Q2hPc2xSNEc3dGFMNEtzZkU4QjF6MzRwRFVYZzVzWHFrLWFfbVVYQmtxY0lvVWZXSkNsRGZGeWpTU2xmb1U3ci1WcEVpLXduR1VEUmNIYVhmdWVtTzJ2dXNBay1ieFZIcTR5M2tscEQ4Z0lHMmZpWjNwaGtpX0ZsQ19IZTZPdXc?oc=5): IBS Intelligence · 2026-12-16 · _AI in finance, Funding rounds_
+- [XCF Global, Inc. (SAFX) Names Interim CFO; Proposed $301M Financing Is Not Guaranteed](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMnprV09NNGRrVXViLWZKeVUwRnlTcGI5N3dqeFJEajR5eXp3ZV82Rm9oR1NIeWxOWkc0STRTQ3p4SmtEYUlCS3A5NjFlaG1ocUhIRUZzcV84S0NEbElOaXRRVWR0dGZxVlQwaGhZRTAtVndnNG4zMGY1QXU0Rl9KbmZOTkdNWHhvNUs5R2l2NXlYQ1NNYkgzMG53amNmUS10U2RYOTRCRHdCZklTUGJZUjFXOHNqVW9Ha3F4eVliQ1ZpUmh1cUNtWWlGVDNQU0dkSmZ5OGNJM18?oc=5): TradingView · 2026-12-16
+- [Axis raises $34.5 million Series A to scale its digital financial services](https://news.google.com/rss/articles/CBMinAFBVV95cUxOeDZNSFJaa01uM3d2Z2NaLTJiQWpoWU9JRkZhWnc4ay1oVGUtTjNOZnZOMUVmV2FHdmdRcUVEMXdZc3BuTFlfYU9fWDEtUldtb1p6eS1RUEJwN25kcHBvLVVfaGxqYU9jd3M2NXJzWEpCLWNyWWdiX2h0Qll6V0lJVnVvSnU4UHZvTG5ENkZ6QTl2LTRKMjhHNFJEOTU?oc=5): Wamda · 2026-12-16 · _Funding rounds_
+- [Egyptian Fintech Axis Raises $34.5 Million Series A to Expand Digital Payment, Merchant Network](https://news.google.com/rss/articles/CBMickFVX3lxTFBFempsY2F5RndQRGpjSUcyUkg4Y1pHLTlKaE91cU1KeWMzWWVDN19FY1BtcEo2dVRnLXJKR2lXWjZoQlI0Q2FFZmtXcXcxSlA1Wi1OU29hTEFEbUtLS2pZVUU0ZTBCQ2NhbHZrYm05NzJjdw?oc=5): Techeconomy · 2026-12-16 · _Funding rounds_
+- [How engineers at American Express, U.S. Bank own AI work](https://www.bankingdive.com/news/american-express-us-bank-ai-engineers/885955/): Banking Dive · 2026-12-16
+- [Egyptian Fintech Bokra Raises $7.4 Million in Pre-Series A Round](https://news.google.com/rss/articles/CBMimwFBVV95cUxNS2huVS12bkJtWURmT2xoeVU3YVVaRHNTNVRQaTJmTDFIdzNOc3hQRWo3dlhHY240Tl9oNUpHVkdJcU1PWXdKZlBHZTdFb1hGQVl4WHhRN1hlMVBaaDhQeTZDdjhMM1F2TzZ4VG5hVEZMd0JxZnhzRGFuWEVXc3BOOXgxeTFCVWh3MEphRE52Znd6YlFSVnBKaDU2SQ?oc=5): CairoScene · 2026-12-16 · _Funding rounds_
+- [Egyptian fintech Bokra targets Nigeria after raising $7.4 million](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ed3BvaHdiSFBVeWEtdHM5UDNWMlY5bFFqSHZPN3o0TnAtZTdxQVMybkt5TlVnb2dWd3RoUDRfcUVLeS1ObnpDY3VJUm9kRXpzc0tNQ1hYeFNIbTVXbEYzM3diVzFRYVZjTXljWnRtU2pPNmR3RGxXdHVETQ?oc=5): TechCabal · 2026-12-16
+- [Egypt's Bokra raises $7.4M pre-series A, eyes Nigeria](https://news.google.com/rss/articles/CBMidEFVX3lxTE1mN0Y3Sk56U0tsMWtlQ1RqM283bmhkSWZZVTE3cUhIQmk5dDFVcFlZMjRqbENPQlZFc0lxNGFobWVvQ3YyQkhMbV9GSmZiRERpT3FhRW5NVVlCaHZLQ3RYUU92NXh4WGlteXVOb3V3NmQ4RHZh?oc=5): Condia · 2026-12-16 · _Funding rounds_
+- [Egyptian Islamic fintech Bokra raises $7.4m pre-Series A round ahead of Nigeria launch](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHBOaEZuSzQtalBrRjZuazNWWUxVQURacl8waE9XcEEtckVlT1hFNjhGdGd2YmhsUTlKUnNTaXNRdFdZbzlPX0pfRVRHNk51MVZFclF0aTIzUHNjTU9selBTa0t3RnpnQXhmbVdfdnEyRC13QkRnODAzczhRdDFwZWc1bTRjb29NNmNUMVkzME1ERmQ5UGVGTkxSRTNSeVZ6SEpkUGsxZlpaZEZMemFWRjRTVzZJdk43bC1rVG10VE0?oc=5): - Disrupt Africa · 2026-12-16 · _Funding rounds_
+- [BW CFO World Future of Finance Summit 2026 Examines The Changing Mandate Of Finance Leaders](https://news.google.com/rss/articles/CBMi4gFBVV95cUxORHc5TWhDTnY0eG1aZVNYZjR1azJMLVZURUZPYkJseUJSekRrNnhpTFBrVnMyVkkyYzJzcURHdGVjb2lMYWEwd0ZhUjAxQUt1NW1qNW9qN3JCY1I2amVBbExVWFZsQldXbklqc29kNXU3S0ZKV2w5S0lFSGhRb0tlN0RIY0NxYXZhVEFyb1gtVUVENEhoSUJIMTFFNlJMS1FHZi1DLWFyX1ZUV19CbFJyZ19XYm0yQTk3amdiVUVnMVVlRUFGTkY3Vng5MzhFLVRPOFNZY2FLYkxLNEhlalBDd05n?oc=5): Everything Experiential · 2026-12-16
+- [Egyptian fintech Axis raises $34.5 million in EBRD-led round](https://news.google.com/rss/articles/CBMic0FVX3lxTE9ETHhodlNic0tBSWZtR2hpbi02OFFFNnRnTHMtVlA5Nk5xYnloajM4RkRKNGxiMko3VWlxaW5CMDdLUXJlVUgtMEx3cWgtWUtMZWduZGF4WEZRenJ5MWF2MDRVaWJQeG1zZFpBTjRsdFFjSDQ?oc=5): TechCabal · 2026-12-16 · _Funding rounds_
+- [Yonder raises $50M in equity and debt to fuel European expansion](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVNlT1RHZVdGMTNjcmU4MHplSmxELVAtU3hPd2o5ZTI1aXd4VUNHS3daWXcyaEJMYXE1NFpraG5xODdfeVhST1NUWTQ4SEJLb21NSzVnVEw0QktuSUxnb1ZJMTJuZWpNSDB0NDZ2dXdNSEJwaGZaYUR3VTR3bDJGWkFCT3ZoSVFaUWVSTGE2QTQ2TF93X0E?oc=5): Tech.eu · 2026-12-16 · _Funding rounds_
 
 ## Source health
 
 - ✅ **SEC EDGAR**: 20 matching filings
 - ✅ **Market data**: 16 tickers
-- ✅ **News feeds**: 70 headlines from 7 feeds
+- ✅ **News feeds**: 111 headlines from 7 feeds
 
 ---
 *Generated automatically by [fintech-signal-tracker](https://github.com/adij26/fintech-signal-tracker). Public data only. Not investment advice.*
