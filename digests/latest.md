@@ -1,8 +1,8 @@
-# Fintech & OCFO Signals: Thursday, December 24, 2026
+# Fintech & OCFO Signals: Friday, December 25, 2026
 
 ## At a glance
 
-- **23** fintech-related IPO filings in the last 30 days, most recently **BEHNEH Ltd** (2026-12-04).
+- **24** fintech-related IPO filings in the last 30 days, most recently **BEHNEH Ltd** (2026-12-04).
 - Biggest 5-day move up: **Coinbase** ▲9.5%; down: **Chime** ▼0.6%.
 
 ## 🚀 IPO signals
@@ -33,6 +33,7 @@ S-1 / F-1 registration statements filed in the last 30 days that mention fintech
 | [VS Trust](https://www.sec.gov/Archives/edgar/data/1793497/000121390026126104/0001213900-26-126104-index.htm) | S-1/A | 2026-12-02 | SIC 6221 | stablecoin |
 | [Liftoff Mobile, Inc.](https://www.sec.gov/Archives/edgar/data/1850351/000119312526480878/0001193125-26-480878-index.htm) | S-1 | 2026-11-30 | Computer processing & data prep | fintech |
 | [Guitar Group Ltd](https://www.sec.gov/Archives/edgar/data/2127447/000118518526005604/0001185185-26-005604-index.htm) | F-1/A | 2026-11-25 | SIC 7900 | fintech |
+| [CSTS Enterprises Inc.](https://www.sec.gov/Archives/edgar/data/2101280/000149315226054262/0001493152-26-054262-index.htm) | S-1 | 2026-11-25 | SIC 4700 | payments platform |
 | [Fidelity Chainlink Fund](https://www.sec.gov/Archives/edgar/data/2166611/000119312526477751/0001193125-26-477751-index.htm) | S-1 | 2026-11-25 | Unknown | stablecoin |
 
 ## 📈 Market
@@ -86,51 +87,38 @@ Benchmarks: S&P 500 (SPY) ▲0.8% today, ▲3.0% 1M · Global X FinTech ETF ▲1
 
 | Topic | Mentions today | Recent avg | Signal |
 |---|---:|---:|---|
-| IPOs | 32 | 26.2 | → steady |
-| Stablecoins | 2 | 0.3 | → steady |
-| Fraud & risk | 1 | 1.1 | → steady |
-| Funding rounds | 11 | 22.9 | ❄️ cooling |
-| Agentic AI | 1 | 2.8 | ❄️ cooling |
+| Stablecoins | 1 | 0.5 | → steady |
+| Fraud & risk | 1 | 1.2 | → steady |
 | M&A | 1 | 2.5 | ❄️ cooling |
-| Regulation | 0 | 3.2 | ❄️ cooling |
-| AI in finance | 0 | 0.6 | · quiet |
+| Agentic AI | 0 | 2.6 | ❄️ cooling |
+| IPOs | 0 | 26.4 | ❄️ cooling |
+| Funding rounds | 0 | 21.9 | ❄️ cooling |
+| Regulation | 0 | 3 | ❄️ cooling |
+| AI in finance | 0 | 0.5 | · quiet |
 | Embedded finance | 0 | 0.1 | · quiet |
 | Real-time payments | 0 | 0.2 | · quiet |
 | Close & FP&A automation | 0 | 0.3 | · quiet |
 
 ## 📰 Headlines
 
-- [Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breache..](https://news.google.com/rss/articles/CBMiggJBVV95cUxNMkVQRlp1WW41TFRBaWcySGtfeXNRa1ZaR3V6N2JJN2tGeDZZVVdocFdzTFJBU2lhQ3VzX3U1NXp4TFR5dXMwQWQ3SW1tbkx5aDI2dl9STkpRSVRVb014MGFOQW96RHlPX0VfT05hSVBFbGh0eTh0UlBGaWFmNGktcWtkMXpSZHpLcU1JbDJzTWhKU1VQMUJWcVBKNkQ0M0FrTEJaX0RUajJVbVdjZTNHbDh1QS1iWWl0MHY2NFBPNVZONUtVSmxYYWRLbnRJRUREaDl1Ym4wYkJSQ3dfUXA1QnotbVdSWmxTTDA4aDRBczFkLUdqNjR0b3hMZDZJVURaSEHSAYcCQVVfeXFMTXFiWjdxTThlVmVucElOZ2U1QXNDMG1MU01BUllnb3Z0N2sxa1BjRm1ZSG52NWU0a3JMdmc4TmhiSUc4aDQ5MFk1VGVycXNKeGJ2QWNxY3Z6NWQ4RDQwMC1lNkFZS01jdnZPazNmdE9EV25iRnpkTmFSZkIzNWlQbE9rdFphV3E2eHRHZGdRazEwcEUwaERteXl2REFHUS1MSEoycy1aQWxTMFljSnlsQndTRDZlY2NHQTRQb3A1LW9iN2FrYWMyUnl1alpXUHlpbWEzSjBkU3VNMDFfWnZqT25zZ1dGckdHdWotOWNqenEwNjRLOFN5VHZWU0JJVndvY2JLd0JOY0k?oc=5): cfo.economictimes.indiatimes.com · 2026-12-24
-- [A Look At IPO-Bound Acko’s Board Room & Captable](https://news.google.com/rss/articles/CBMieEFVX3lxTFBKUVU4THZzSEczS1hSWFg0VkY3aW82QjhJUXE4Q2Rvd3Z1VDJJNkVNcGpTR0FIYmNkUmxUS2lMT1N1aVp6MU43dC01eWFTMmZvdDVDeVpvR0g5aEZ3Q2ZpdmFlZW5oVnEtVTlfY1dRbXN2UkN2R0tYdg?oc=5): Inc42 · 2026-12-24 · _IPOs_
-- [Ishaan Infrastructures Records Auditor and CFO Resignations](https://news.google.com/rss/articles/CBMihAFBVV95cUxPYnd6UmxYWlVwVEc0MEwzQ0M3UUhBaUhVMjBXQzhMQ2ZJZFNDZ1JnNjREbVpQUUFCbDExeEs2R05uZ2JvVnhlVV94elFucnV3MWlqZTZlUGk1YWlEaUNIU3Z2SlVjTGFSLWwwV0k1RENMUWdlbVhwNXNkNjF4OVBqN01IV2U?oc=5): Multibagg AI · 2026-12-24
-- [In Numbers: 5 Trends That Defined Arab IPO Market In 2026](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHFweGZJbzZpUllKVVBocEJQTUJuNVZBOXRBcmdubkU1cEpWXzZrc19BSmIybDAzREtPcTA2WkpRWlJrN1Y4MkJ6bTdMcnczTTVfUWpyeDBnLVVzdFlnYWQwVUNWX2NiQzhsVnVoOGhNNzZXUVdqaHJUbHc5ZnNVVjRrR1puZEVzamYtNGFocU5ybmc2R0t0Q2tQcDZWbHhhdjRzWlhsaFFGbmFKMS0yWTB1NFk?oc=5): Forbes Middle East · 2026-12-24 · _IPOs_
-- [Scripbox Files Confidential DRHP Ahead Of Proposed IPO](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQmJHblVrVmIwUjJ1dWlTVS1Zc3pwTlpTT1VrSG00ck9DNktxMzl4cTZkYUNBbXRyM2FkTHVUR1FwQk9SbkZ2djNhVTdmME1KY2xuOTcyWU5QRlFwNjN3eXFKVFJxcmI5bXpBY3lyYi1Xbl92dVl0VXhDV3hjMTNrTm1QUGJjSnFMRk5TUTNnN3hoN0xxc2hqTWlocw?oc=5): BW Disrupt · 2026-12-24 · _IPOs_
-- [Acko flags IRDAI’s proposed distribution reforms as business risk in IPO filing](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb1RpQnlxU242X1BZOExRNjhvMmJGakxKV21kSW9JTUd3WGhTTWRQakVsQWF6Ym5GNWkwWGNtV3dnNE5ENU55S0ZWdTlxZ2RpN1VmZzhNN2tnOTR5UzFSV051Xy0xRTNnRGxIdE04Tmh6a3Z5TWZETzVHb2RNbDhETjI4UVdkSWttZE0w?oc=5): MediaNama · 2026-12-24 · _IPOs_
-- [How IPO-bound PhonePe became a profitable fintech firm in H1FY27: Check expected timeline, issue size, dividend policy](https://news.google.com/rss/articles/CBMiggJBVV95cUxNaXFQcHRRT1JZMkx6V1lDQlc1WmVvSWFTNTBVcDhxallobEo1bFFiT2tkTkhIZGJtUllBSnVRRzlrRzRtSFJHSTR6cnlRQklTczVLclBSQkVyTnZmWVEtbjBOWGktUXIzZzNYc1FtX09NNEo2b01obURpNEt1dU9tSTlGM0FIUDljdUZOb0x1ZzBDdGp5ZUd6RzZNRU5FWXcySjd1RllVUHRUdkpCYXNNU1dRS1pweWw2aXpFV1BfcGpJMHJGbGZRR3VZT2J6dEo5Qm5BbEVadnRTZzJPU04tZWZuY0V2bGlFcFJ6dWtWemNjeFFoMERMZjFLYTR0a1FrOGfSAYcCQVVfeXFMTTBLem9GNnRsakw0VHU1SjE3V1RxZE1kajZVQkR0dkJ0NlBvSks3OHQ1czhkaEZubmYyM3hBSl9yMFN1Zml2TWUyNndJYUJXTTExUFZBRGM5ZmRaaG5aU2J0cVVYcWdQeXpuamZieWxvd2NZYjdHVGVXc3QtUFB5YS0zZnZjVU9wWi10Umg5RG42VUU3cUFWY1BLQXJXZnFhN0xIc1Rfa0hLaExpeW9fRDNvVU1HbklaNU11MURFMWVJYmRkc1dJb3lGTTFTZ09jb0lVTWJPMGxpN1BEZDkyTkNKaE1sVkVYajdPYlZsbjJUeU1iUWpScGd6amhxZUxpNUJ3WVpfVlE?oc=5): Livemint · 2026-12-24 · _IPOs_
-- [Thailand’s Finnomena raises $38.7m in IPO, shares fall 6%](https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3pnWWxuUDVxTmVST25ZNE1hd0tpM0ZkWlBjYWE2bG9FRVFUZ295WDZHSTkxT0duQU5KM0M5ckhaSjZwdk11R3ROd1JIMm1nclhmMm1yend1Z3pyRWVwVDdsYUQ5dDdiWGhxMVdMRVV1SzJpMWJGRHRtZFBic3lnTS1LUmNEd2ZUdDNVVTZ3?oc=5): Tech in Asia · 2026-12-24 · _IPOs, Funding rounds_
-- [India’s Tech Startups Raise $11.9 Billion in 2026, but Funding Deals Decline 38%](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSW5kelU3Smg4cHFQb2UzbGNURVZlWXlrNl9LdW1jWWlCZWhDWlVxNzA5UmN3ak1mNTFxOHd6MHIwVGxvQ3hFUWVYT0lIRE12Y2lsUEhfbHlUZVNLUTF0SE9iU2x3d25pcXdhclhxejNrOUNCeVQxTnVINHR3Z3plWXlUbTFnUGFlcjNpMWhXYnlWMHVfZnFNYlM5NnhyeTVNcThkaXh5TQ?oc=5): Bold News · 2026-12-24
-- [Accel-Backed Scripbox Files IPO Papers Via Confidential Route](https://news.google.com/rss/articles/CBMijgFBVV95cUxQMEhsano5UVpfNElYMXNtNWg0d25jeGM0VE5tUXpsbWQwT1R2bFRiZUVfeGNJZUQzbHlvbExSN21BbzUwVUV4a0J1Y29sQVg2Z09UbU1qME9zaF85b282OEZ1X21DQk9QU2FJb3I1OHR0VTM5M3o5OV9kZEpzUkV0c1JaUkJNcWttQlFJeXNR?oc=5): Inc42 · 2026-12-24 · _IPOs_
-- [5 IPO's to lookout for in 2027](https://news.google.com/rss/articles/CBMic0FVX3lxTE02QzQ4Q1FRamRpLTVTdkVFZ1ZURXIyc181Y0dfNUV6c25DbUFxaVZ5aWZoN3ZxeGZjNTVvS2RJSWdBMENxd0d4UkJKYmJpR1pvUlhhQUNueVBoZnd4TDBRUHhMUExiWjNzb0xiZjdaUEhxcWc?oc=5): Fast Company South Africa · 2026-12-24 · _IPOs_
-- [AI, Automation & The Future of Finance & HR](https://news.google.com/rss/articles/CBMirwFBVV95cUxPOExjTmd2MnhrVWwwNTV3b1VFbGdyS0tBYjJpaG1pUUtBVFoxM0dPRDV5eF8xb081WF8tTDRQUlpCVnhMSmVmRzVGNWpuX3hkUHFrb2oyZHg1RW82LTRBcU5lMmU5bUplREMtZFNtdk0yMncxa1pRMnpjWkRTY1lrVTJfZUhPVDJYaEY4eElQQWQzeHZVQVpVbzVMc0ZMM1JJOEVyYkgwRUh3bDZ4MGRj?oc=5): Superpower Daily · 2026-12-24
-- [Carlsberg India set for debut as liquor makers prepare to tap IPO market](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjN0aXpQdURuX0I0cHdTbkh5cjNxN3Vzc0lsVnRSTXJWZ0c5dnhaMUVhMHpIYl8wb2hULWliMnFPWTIxTmNYaUl5NDlxcVNvaXhxUGJ4T2gtXzBObTJ3TkhGVlJpQW90Z1hsS2ZjRHRuaVVKYXpUVDRlLXlqS1gxWFBfcVl0cE9lWVZYUk5Td29FWXZZYmtWUWZ1a2UwVXdJRWtKNEx2bTdvMk54UTNjM29rUkVfOFdiMHcyQkxkMXh1X0xERk15NHRubEJnSVFTNlhRatIB2gFBVV95cUxPaUpHbURqY3FQN0J3c3p3RkZIMHh6c3EyamJjZ0FGYmVaN041MWNIOGYwd3d0SEt3X1Fvc1F0a1JFSmF5RF9XS2hOUzVaTUNOeXpycncyU0dlanFRSGhYSnRZTDFKcUxuc2dIbE13Z2VpQWxvUnBEMnhqRVUwYVNfaVNLSjh6dWVNSzhnNXhnODdQQmM5UlVOZ2tHUm5YeWZsVXRKZjJ5QWtLV1pUNTN3cjFSX1RzOE5qQTJ1ZDNKNU1tS0xOVWFzNTVVcTRxLWY5dTNoWEo5ZDc0Zw?oc=5): Business Standard · 2026-12-24 · _IPOs_
-- [Satellogic names former AeroVironment finance chief McDonnell as CFO](https://news.google.com/rss/articles/CBMikwFBVV95cUxNODB0cjdLQmpsTThvT2RhdWJuVnB0QzRzanhGTmp2cDdMdDdSb2xrSUxIN29ydTh1MWxqNkdmYWl2V1NrY2ZoRlJhWU90MURVbXFPLWVaN0dFaVh4VGhGeS1uNEczQjNHQnRmN0RjdVh4SHBqMVpzcHlGdG9VckZCRWpmMDExTDRqdUQwNllUc2RXekU?oc=5): MLQ.ai · 2026-12-23
 - [CFOs need to look beyond AI efficiency gains in 2027, OneStream CEO says](https://www.cfodive.com/news/cfos-need-look-beyond-ai-efficiency-gains-2027-onestream-ceo-says/886756/): CFO Dive · 2026-12-23
 - [FIS, PayPal make C-suite hires](https://www.bankingdive.com/news/fis-paypal-make-c-suite-hires/886753/): Banking Dive · 2026-12-23
 - [Fed’s inflation gauge rises to three-year high, odds of rate hike grow](https://www.cfodive.com/news/fed-inflation-gauge-rises-three-year-high-odds-rate-hike-grow-unemployment-Bostic/886751/): CFO Dive · 2026-12-23
 - [Wisconsin bank lays out 4-year succession plan](https://www.bankingdive.com/news/wisconsin-first-bank-lays-out-4-year-succession-plan/886750/): Banking Dive · 2026-12-23
 - [CPA licensing reform likely to ‘wrap up’ in 2027, professor says](https://www.cfodive.com/news/cpa-licensing-reform-likely-wrap-up-2027-professor-accounting-audit/886747/): CFO Dive · 2026-12-23
-- [AI Will Shift Finance From Transaction Processing To Strategic Advisory By 2030: Gorav Goyal](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc25ULW5iVzcxbF9qTjNYbDBfcjJTMExpdmVnZlVweVpqYmZQY0J1YlVNV25VNWhzb1pGYi14akJhdEFLZ2dZUGFMYVF3d2ZXMUtqTXJMb3RhLTZvWm94eFlDZFZPVWpFRm8tME1HYnROdUlxaGVLUWtvTTlLT1RlZnZobmNZNndJWFgyQWVXR09UQmZCNVJIY1kzN2FxaUNJeTZ2dVdDRzBOQ2xiM1laWnRoVUNCUGFqOFZBLUw5bXdXT3B4Ui1ITkNvWS1LNnZUQ0hPcEVGci1ScFlzcmR3ZnZn?oc=5): TradingView · 2026-12-23
-- [Howard Fu Appointed Chief Financial Officer of Campfire](https://news.google.com/rss/articles/CBMigAFBVV95cUxNemplajZGMVpMMkRkcjAzMm9BOWMxM3dhX2FqVi1HNlFlaDZKODFFOEJ4VXJSRmhUYnh3QlpJS05TMDZKeXBtZVBpTUhIc3VEMkt4Qk1CRlBpbkdjak52MGxFZ2Y2Z3Z5TlV4cW9rYm1fWDdDWXBGd002cGcxNk1YeA?oc=5): https://hrtoday.in/ · 2026-12-23
 - [MoneyGram fined over cyberattack](https://www.paymentsdive.com/news/moneygram-fined-over-cyberattack/886737/): Payments Dive · 2026-12-23
 - [CFOs to take ownership of value, strategy in 2027: EY](https://www.cfodive.com/news/cfos-take-ownership-value-strategy-2027-ey/886734/): CFO Dive · 2026-12-23
 - [Hub Group accounting firm Ernst & Young to step down](https://www.cfodive.com/news/hub-group-accounting-firm-ernst-young-step-down/886736/): CFO Dive · 2026-12-23
-- [Navin Bhatia Appointed CFO (India) and Vice President, Global Finance at ADP](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHVOR0hPZExqN1RrbFJCLS15TUdrRkNpdkRwaFZQOVE3TzBoMFdkQy05ZGpIa25tQzJnSE84UFd0LU5lcXRFUm9NMU43T1R1eUlGRWtrTElQUDZ2bjFrcWJyUG41N3RkWHNHMTNYMDlqMVBMRjRJaUlrWmhpN09CZmFja3dRQjdjNjAxS0I1aFR1cy1QZWl2Yw?oc=5): https://hrtoday.in/ · 2026-12-23
+- [Minnesota credit union to expand Milwaukee-area presence](https://www.bankingdive.com/news/minnesota-trustone-credit-union-acquire-first-federal-bank-wisconsin-milwaukee-area-15/886690/): Banking Dive · 2026-12-23 · _M&A_
+- [Stablecoin issuer failure process lacks key details: panelists](https://www.bankingdive.com/news/stablecoin-issuer-failure-process-lacks-key-details-brookings/886689/): Banking Dive · 2026-12-23 · _Stablecoins_
+- [BofA sharpens scam-fighting strategy](https://www.paymentsdive.com/news/bofa-sharpens-scam-fighting-strategy/886598/): Payments Dive · 2026-12-22 · _Fraud & risk_
+- [Consumer confidence slumps amid stock market setback: Conference Board](https://www.cfodive.com/news/consumer-confidence-slumps-stock-market-setback-conference-board-fed/886647/): CFO Dive · 2026-12-22
 
 ## Source health
 
-- ✅ **SEC EDGAR**: 23 matching filings
+- ✅ **SEC EDGAR**: 24 matching filings
 - ✅ **Market data**: 16 tickers
-- ✅ **News feeds**: 101 headlines from 7 feeds
+- ⚠️ **News feeds**: 12 headlines from 4 feeds; unreachable: Google News: fintech IPO, Google News: CFO + AI, Google News: fintech funding
 
 ---
 *Generated automatically by [fintech-signal-tracker](https://github.com/adij26/fintech-signal-tracker). Public data only. Not investment advice.*
