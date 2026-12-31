@@ -1,9 +1,9 @@
-# Fintech & OCFO Signals: Wednesday, December 30, 2026
+# Fintech & OCFO Signals: Thursday, December 31, 2026
 
 ## At a glance
 
 - **25** fintech-related IPO filings in the last 30 days, most recently **BEHNEH Ltd** (2026-12-04).
-- Biggest 5-day move up: **Paychex** ▲4.4%; down: **Circle** ▼6.9%.
+- Biggest 5-day move up: **Workday** ▲2.9%; down: **Robinhood** ▼7.7%.
 
 ## 🚀 IPO signals
 
@@ -12,8 +12,9 @@ S-1 / F-1 registration statements filed in the last 30 days that mention fintech
 | Company | Form | Filed | Industry | Matched terms |
 |---|---|---|---|---|
 | [BEHNEH Ltd](https://www.sec.gov/Archives/edgar/data/2136246/000121390026126787/0001213900-26-126787-index.htm) | F-1/A | 2026-12-04 | Business services | embedded finance, fintech, stablecoin |
+| [VCI Global Ltd](https://www.sec.gov/Archives/edgar/data/1930510/000121390026134525/0001213900-26-134525-index.htm) | F-1/A | 2026-12-31 | SIC 8744 | fintech, stablecoin |
 | [T3 Defense Inc.](https://www.sec.gov/Archives/edgar/data/1787518/000118518526006243/0001185185-26-006243-index.htm) | S-1 | 2026-12-28 | SIC 8742 | fintech, payments platform |
-| [VCI Global Ltd](https://www.sec.gov/Archives/edgar/data/1930510/000121390026126463/0001213900-26-126463-index.htm) | F-1/A | 2026-12-03 | SIC 8744 | fintech, stablecoin |
+| [ConsumerDirect, Inc](https://www.sec.gov/Archives/edgar/data/1569744/000149315226059021/0001493152-26-059021-index.htm) | S-1/A | 2026-12-31 | Computer processing & data prep | fintech |
 | [Oura Inc.](https://www.sec.gov/Archives/edgar/data/2133022/000162828026081480/0001628280-26-081480-index.htm) | S-1/A | 2026-12-30 | SIC 3571 | fintech |
 | [DMINT, Inc.](https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/0001185185-26-006261-index.htm) | S-1/A | 2026-12-29 | Finance services | fintech |
 | [Teamshares Inc](https://www.sec.gov/Archives/edgar/data/2048951/000119312526511076/0001193125-26-511076-index.htm) | S-1 | 2026-12-29 | SIC 5900 | fintech |
@@ -27,7 +28,6 @@ S-1 / F-1 registration statements filed in the last 30 days that mention fintech
 | [Meey Global Corp](https://www.sec.gov/Archives/edgar/data/2134106/000121390026131001/0001213900-26-131001-index.htm) | F-1/A | 2026-12-18 | Computer processing & data prep | fintech |
 | [Neo Aeronautics, Inc.](https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/0001213900-26-130806-index.htm) | S-1/A | 2026-12-18 | SIC 3812 | fintech |
 | [Neksai Inc.](https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm) | S-1 | 2026-12-18 | Prepackaged software | fintech |
-| [ConsumerDirect, Inc](https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm) | S-1 | 2026-12-17 | Computer processing & data prep | fintech |
 | [UC Automotive Holdings Inc.](https://www.sec.gov/Archives/edgar/data/2144445/000121390026129209/0001213900-26-129209-index.htm) | F-1/A | 2026-12-14 | SIC 5500 | fintech |
 | [KeySavings Bancorp, Inc.](https://www.sec.gov/Archives/edgar/data/2168935/000110465926136591/0001104659-26-136591-index.htm) | S-1 | 2026-12-11 | Unknown | fintech |
 | [Judys Acquisition](https://www.sec.gov/Archives/edgar/data/2163649/000118518526005904/0001185185-26-005904-index.htm) | S-1 | 2026-12-09 | Unknown | fintech |
@@ -39,100 +39,100 @@ S-1 / F-1 registration statements filed in the last 30 days that mention fintech
 
 ## 📈 Market
 
-Benchmarks: S&P 500 (SPY) ▼0.9% today, ▼0.5% 1M · Global X FinTech ETF ▼1.8% today, ▼4.7% 1M
+Benchmarks: S&P 500 (SPY) ▼0.9% today, ▼2.2% 1M · Global X FinTech ETF ▼0.7% today, ▼6.8% 1M
 
 | Group | Avg 1M | vs S&P 500 (SPY) |
 |---|---:|---:|
-| Office of the CFO software | ▼1.2% | -0.7 pts |
-| Payments & lending | ▼2.8% | -2.4 pts |
-| Crypto & trading | ▼4.4% | -4.0 pts |
-| Recent fintech IPOs | ▼2.0% | -1.5 pts |
+| Office of the CFO software | ▼0.7% | +1.6 pts |
+| Payments & lending | ▼6.6% | -4.4 pts |
+| Crypto & trading | ▼9.5% | -7.3 pts |
+| Recent fintech IPOs | ▼4.5% | -2.3 pts |
 
 **Office of the CFO software**
 
 | Ticker | Company | Price | 1D | 5D | 1M | Off high |
 |---|---|---:|---:|---:|---:|---:|
-| INTU | Intuit | 275.70 | ▼0.8% | ▼0.8% | ▲1.9% | ▼58.4% |
-| WDAY | Workday | 168.55 | ▲0.5% | ▲2.0% | ▼5.1% | ▼21.5% |
-| BILL | BILL Holdings | 61.73 | ▲0.1% | ▲0.1% | ▼0.5% | ▼6.5% |
-| BL | BlackLine | 26.14 | ▲0.5% | ▼1.9% | ▼4.5% | ▼54.5% |
-| ADP | ADP | 321.51 | ▲0.1% | ▲2.9% | ▲2.0% | ▼0.1% |
-| PAYX | Paychex | 114.30 | ▲0.1% | ▲4.4% | ▼0.9% | ▼10.2% |
+| INTU | Intuit | 274.70 | ▼0.4% | ▼1.5% | ▲0.4% | ▼58.5% |
+| WDAY | Workday | 167.40 | ▼0.7% | ▲2.9% | ▼3.4% | ▼22.1% |
+| BILL | BILL Holdings | 61.72 | ▼0.0% | ▲0.1% | ▼0.6% | ▼6.5% |
+| BL | BlackLine | 25.95 | ▼0.7% | ▼0.5% | ▼1.6% | ▼54.9% |
+| ADP | ADP | 317.67 | ▼1.2% | ▲1.6% | ▲1.7% | ▼1.3% |
+| PAYX | Paychex | 113.90 | ▼0.3% | ▲2.8% | ▼0.4% | ▼10.6% |
 
 **Payments & lending**
 
 | Ticker | Company | Price | 1D | 5D | 1M | Off high |
 |---|---|---:|---:|---:|---:|---:|
-| PYPL | PayPal | 55.84 | ▼1.1% | ▲0.4% | ▼5.6% | ▼10.4% |
-| XYZ | Block | 72.49 | ▼0.2% | ▼2.4% | ▼5.9% | ▼18.1% |
-| AFRM | Affirm | 66.08 | ▼1.2% | ▼0.8% | ▲4.9% | ▼23.0% |
-| SOFI | SoFi | 12.70 | ▼0.6% | ▼2.2% | ▼5.8% | ▼56.6% |
-| TOST | Toast | 33.72 | ▲0.1% | ▲1.5% | ▼1.6% | ▼8.8% |
+| PYPL | PayPal | 54.39 | ▼2.6% | ▼3.6% | ▼8.8% | ▼12.7% |
+| XYZ | Block | 71.74 | ▼1.0% | ▼2.9% | ▼9.8% | ▼19.0% |
+| AFRM | Affirm | 65.28 | ▼1.2% | ▼5.4% | ▼0.4% | ▼23.9% |
+| SOFI | SoFi | 12.65 | ▼0.4% | ▼4.9% | ▼8.7% | ▼56.8% |
+| TOST | Toast | 33.37 | ▼1.1% | ▼2.0% | ▼5.3% | ▼9.8% |
 
 **Crypto & trading**
 
 | Ticker | Company | Price | 1D | 5D | 1M | Off high |
 |---|---|---:|---:|---:|---:|---:|
-| COIN | Coinbase | 93.30 | ▼3.2% | ▼3.9% | ▼10.2% | ▼63.5% |
-| HOOD | Robinhood | 70.28 | ▼2.5% | ▼6.7% | ▲1.4% | ▼43.6% |
+| COIN | Coinbase | 94.52 | ▲1.3% | ▼3.8% | ▼13.8% | ▼63.1% |
+| HOOD | Robinhood | 69.96 | ▼0.5% | ▼7.7% | ▼5.2% | ▼43.9% |
 
 **Recent fintech IPOs**
 
 | Ticker | Company | Price | 1D | 5D | 1M | Off high |
 |---|---|---:|---:|---:|---:|---:|
-| CRCL | Circle | 43.38 | ▼3.7% | ▼6.9% | ▼10.3% | ▼67.3% |
-| CHYM | Chime | 32.97 | ▲2.2% | ▼0.9% | ▼2.0% | ▼10.3% |
-| KLAR | Klarna | 14.37 | ▼1.5% | ▼5.0% | ▲6.4% | ▼54.3% |
+| CRCL | Circle | 43.99 | ▲1.4% | ▼6.0% | ▼11.2% | ▼66.9% |
+| CHYM | Chime | 32.74 | ▼0.7% | ▼3.5% | ▼4.7% | ▼10.9% |
+| KLAR | Klarna | 14.33 | ▼0.3% | ▼5.8% | ▲2.3% | ▼54.4% |
 
 ## 🔥 Trends in the headlines
 
 | Topic | Mentions today | Recent avg | Signal |
 |---|---:|---:|---|
-| Funding rounds | 16 | 20.1 | → steady |
-| IPOs | 14 | 24.2 | → steady |
-| M&A | 2 | 2.3 | → steady |
-| Agentic AI | 0 | 2.4 | ❄️ cooling |
-| Regulation | 0 | 2.9 | ❄️ cooling |
+| IPOs | 16 | 23.9 | → steady |
+| Funding rounds | 11 | 19.6 | → steady |
+| M&A | 2 | 2.2 | → steady |
+| Agentic AI | 0 | 2.1 | ❄️ cooling |
+| Regulation | 0 | 2.5 | ❄️ cooling |
 | AI in finance | 0 | 0.5 | · quiet |
 | Stablecoins | 0 | 0.5 | · quiet |
 | Embedded finance | 0 | 0 | · quiet |
 | Real-time payments | 0 | 0.1 | · quiet |
 | Close & FP&A automation | 0 | 0.3 | · quiet |
-| Fraud & risk | 0 | 1.1 | · quiet |
+| Fraud & risk | 0 | 1 | · quiet |
 
 ## 📰 Headlines
 
-- [OppFi and BNCCORP End Proposed Bank Deal With Cash Settlement](https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3E1d2QwNWVXalpWRWQwMERCNHhHOGtLTWE2TGZYanNVdXgwWHU3d1QtaXhzaW1MX3VDdmlXUUFoRlFaODd3c2R0T3FSRndKSHFWLUpQMHpkeXlkLTFzZ1d0aXRrb3NwTmJJbHM5MkNRVUZTWmtDV0YzblI1aE54MnZJN2Fwdk1OR1lGS2tnZEZQdw?oc=5): Securities.io · 2026-12-30
-- [Luminate Bank Agrees to Buy Interlinc’s Strategic Assets](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUlzc3lBbnRPaVdXdkpLRE1WUjB2NFNTamVhYmJnSjhGY3pWVTM5eGlBVi1MdEJfY1BQZk54dXNJYjFHYmI1eWNDNHBNMDcyeE9UZWR5NjJrX3pNRjkxc1QzMW9hUVExRi1VaW1selpzcDF0ZkxPRmpDMW5kWG9ycE1UdkhHXzY0c3c?oc=5): Securities.io · 2026-12-30 · _M&A_
-- [CCC Intelligent Solutions Cash Buyout Wins Stockholder Approval](https://news.google.com/rss/articles/CBMilAFBVV95cUxPc29ablVuNmVqUEI1WnBKdnFRN0NPVWM1Nk5IYmxBOUVIRjJHdHZ2REswZGZCT3pQWWw4eGFOQmV4RjRreFY3eGpvZzd5T01LalZaOW44WkFiVndXY0dvbEhfTXlBV2FUUXlMTnh6RjIzTU9taUhaR0tROU1KNzRYcDRhekw3TlB2cmVyMURSanVEQkE5?oc=5): Securities.io · 2026-12-30
-- [XTX and CVA Innovation More Than Double in Hong Kong IPO Debuts](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0hPdDhKMjc0NlhUcDB0eGNHbFZzck41RGxubExwTmZrNlltdExrb0hSd19rY1F0TnpjT0oyVWk3Q3VqVmJ3ZHEyeUJhR2dqdzJsOU41UGk3SWl3UEZfNkJJbHI3RzhhMFlRVnYtSDVPdnhoZzRVV2RZMG9qN0lidVF3WlJUeTE3b3J5SWYxUGxET3JY?oc=5): Securities.io · 2026-12-30 · _IPOs_
-- [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/): TechCrunch Fintech · 2026-12-30
-- [These Companies Could Be 2027’s Big IPOs](https://news.google.com/rss/articles/CBMijAFBVV95cUxQOGxUOGhzV0RMQnNmN3I4LXNxZHcxekt6OUNPQm5hdmRER184MklUU043TXhnZHIzbzVmQXF2VERTWE5HNkNVb3A0Wk9sY1BoMzJnUmJFdldONkxRRS1lcE1TejRNT2xCU3ZQa0RpQ0h4ek4yb1ZVZmpOVDlCMDVKU1JUaXBjVjhOYW1kaw?oc=5): Morningstar · 2026-12-30
-- [Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026](https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWtGVWJqRlNjcS15TXZQMGVHTGx4UzJxUUR4TUJrWk4tb3BFdV9CTGhLSElQWEJ6M29XZ0NLTTNhN3djM1Nmc2ZFQ29TOU1JUHZiUzVoVlRXSGF0SHYtajNMOURoNlctdDVOUW12MXpBQkUxQ2U0SWVQaTVkUzdybXZQWVlKM0M1a09fREtWN0ZmRWM?oc=5): Inc42 · 2026-12-30
-- [People, profits and the changing c-suite](https://news.google.com/rss/articles/CBMiugFBVV95cUxORS1zM1l4Sm05Q2VMUGFmWTFwTGFBOFdWWTZpZ2ExNUdfamtGVFI2a2N3VjhxTnpaSzhsV2YyMjhta0FNNE5uV1lveDNuMDhKOXNGRUpwclZKUTJURU9PRkFENjM1N2VoNHc4dE4wTXdMUFJFWWhOWXBySTR0MW5Vc2kxb1pONzZCSHFPV0NzLW9CclU4RmpEcHZYdXdPUHJ5eHR3T3pFUGQ2c1ZmRUVZZUNULWs4T2EzdVHSAb8BQVVfeXFMTURkQktlZ2Vxa0hRREV6VzFDXzdUNmxXbnlVVmFzeDhpcGRYUzdhYjI1UzZZNTR1akxTYWhNSW1kYWNSX2M5OC1wLU40Z2QzTzZ1bUhvS210dUVoUTQ3WjN4R0NsalRpY2FCTm4yWUJFYm5nbzJnanYzSnVzOEhXeUpTSDVzbW5GS2hyeUVGTy0xR2hzWlRyNy1peUJZNmhCeDI2NDBJX3ZsckR5ekU4VURiOEo4NzVZcG5fQUdqc28?oc=5): The Economic Times · 2026-12-30
-- [Yearender: Pakistan's IPO market breaks records in 2026. Here are the 10 biggest listings](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCVFRTd1FfSjIwVjdMdDlfNEduRGZGUEhJbks3V19kbXctOVV2UmdYRjBjNUUzN2pnVXN0b0ZIbWlKQmd6VVhZWEZzdXZRY1dP0gFWQVVfeXFMTkxwaDBJNGJyMTB1ZHJISjNqcjZTTkRZdVVILWxNNklpOVUxeFBiRW41bGRseHloTVhuWGhMbTN6aWdBV211dlhFSlI5ckx5ak16a21MTkE?oc=5): Business Recorder · 2026-12-30 · _IPOs_
-- [Can London share in 2027’s anticipated IPO surge?](https://news.google.com/rss/articles/CBMihgFBVV95cUxNMXNYT0JBYjhJRUYwNlF0ZzNrOFNmYS1WUk1WRnZ0RzRsejFFWjJha3BiS2tSZVE1ckx2Tmd2UkV4NFpwYV9vUHJzTldYU0ZQTmVFY0NvQWZ6OHRXWWcwUWxiSi1ZenlUS3I2TkZZaGNqZE9kbk1JclRKWDBnTi1pZnBSTF9sUQ?oc=5): The Armchair Trader · 2026-12-30 · _IPOs_
-- [IPO Lock-in Expiry: 149 Firms, About $100 Billion by March](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVVcwQmlFa3BnUnoxcGEySEUxR3J4TzQ4NlROQXR1OEYwbmVaR0FacXp0MU5KZXMtUWFVd2FuZThrOGItNHZTOEdlaFMyS1VoUFBsUzItSm9mWlV0YjhKY2I2b1FJLW5lRlRtTHJoMlkzOUdBckpyNFFGbHhFWjhkbWpUVnpaWlVXcjVfNy0wWk9ETXFnLUlNOGlVOHc1M3FIX3lMTllDRTJ5dEtvdDRVMFNUV1FkSWNxbUxrcGlxTC1qT1k5dklVVDdRTnlwbnBMblhVUElVYl9XRHMxeGJv?oc=5): Univest · 2026-12-30 · _IPOs_
-- [From MNT-Halan’s IPO to Breadfast’s $50M: Egypt’s Defining Deals of 2026](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDBQQWFldlVGREJLaEtsZjNndU1zR1M3djVHelhBMGZFQlJsaUtwQ0VWaDZjanZMTmZsR2hwNWZ6cm5SWE11UW5RTDJ3SU96VHRzMDh2WDhDNlJ0QUFLLWpiUXlOb1JzbDFqaUVQMC1OZEg2NFg5UWVtbFlielFMRjJvd1ZXTzJCdFNOZU9fS1dFUW5razZ0RXVn?oc=5): Arageek · 2026-12-30 · _IPOs_
-- [IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027 | Full list](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaER1elpwQnp6YnVpdjlERjBXXzUxSWxRUGpsMHphWFAxT2FObzJVSGVjUFRKd25XXzZfYmV6akxCVzhtT3F4S0I3dnlfa3RKOHdIR3dZbnNMT2NQSWloajNRSzc0SnRqN1Nnb3J3XzBNRHl4blJ5MHBKdUp5eVVXRU1pREoydzRERXZOT2tsSi1qeU9HREJNaXJVb1lnSjREYmwxOGhTYUl5SW9CdkxkSnh4QmdqcEJBU0EwU0o0bncyaE0wMW9iNEpWbUlvcF9kdURVYmpwOTFaaGRIbkFfUzA5RGp6RWJLNWFPb3ZNb0ozRi1yN3dNbnFDbFUxZ9IBgwJBVV95cUxOal9xcjFQMUNJbGJlOV9XN1Fycm50clZxdHAwYjFoMV9HdlBCSEM1Y1NZMHNOOC1DNkhqOU81ay1sNG04NUREckhLSjc0a21xSUMtMDdGODNNaUFURU1LVFRRWGkwc2JrY0Q3Q29EdzhVZkZZSDFHOHZ2SmlvRnhONjBZZGk0N1lYZDFnaHp5RzFXS25xT0dPUnZLQWpST19yM0RydjhtWFVvb3J4SWJwM1pFYzFHNXl0X3pSWDJTYWdMMXVZSG9oVDBqWjYyN1NXcXJTWGlhWkhURWdnNjFtSG5Hc0JkQTYzdjRpTy02UnY0WWlYenZuWjFuUkZEUmdYTUVN?oc=5): Livemint · 2026-12-30 · _IPOs_
-- [CFOs Head Into 2027 With New Investment Priorities](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2lldWdlVGpIems3OS0tQmxLSXNEejJOUU91UDlXV0RodkRDaUs3Nk9zMjdGRmlycFI5bXY1VHg3SC1PWGFGMmFncnlTWFlUVU11OHR1T1NjcXUtVFk5VmFJekhrVXpEUWFEanI1S3JuVWtjNER0SHZMa2c1SGVtZF84SmlEMFViVDZqS3kxZExFSF9CMjFRU0ltQQ?oc=5): PYMNTS.com · 2026-12-30
-- [Indian start-up funding stays flat at $12.9B in 2026](https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGJEOHl3a3QtOGJpUjhOWEZ6d0xaQ0xXUVdvVmh4UnpMU3l6NmJPQ2YzbFlNR3F5ZkhsU09vTk5WU3RqNS0td09GSGc4bkRjRE5TNFI5eUo2ODctUjZXTlZpaUhkNU92dXlEbGVHX21WSEhDeUNSdUttZGFQbjRHUmhJMkQ3N1dVY0NTbWJYLVpVbThpempnZ3hjNTQxZk9uUkE?oc=5): NewsBytes · 2026-12-30
-- [Indian startup funding remains flat at $12.9 Bn in 2026 as AI overtakes fintech, IPOs hit record 21](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWE1vODN5YnZrbmZtMW5yNElrY2ZYOWxzWXV0dlNPdzhkSmVwVS1CR2NBUDEyTFJtd0JNVzJaNU1lVld5Nm5JWjg5VU1QZ1ZCdmZlU1RrTGIwcXZvcWwyUm9jR050MkhWb25jOURFVGpEdllQZHlFbmhRRkI4ZFBpYWhTRWt3WWJvd0VySjhQX0ZtNVhrRF9IRnRjdjdicllsYjNPWWxLYzhoVUE2Wk9IbjRBZlZYMENNNmNRTkQ0OXd2Zno2elB4VUE3dDVYMkN1UmlsOGtkamRxQllZQldoTkhqSC1YUzBYUHo40gHrAUFVX3lxTE1YTW84M3lidmtuZm0xbnI0SWtjZlg5bHNZdXR2U093OGRKZXBVLUJHY0FQMTJMUm13Qk1XMlo1TWVWV3k2bklaODlVTVBnVkJ2ZmVTVGtMYjBxdm9xbDJSb2NHTnQySFZvbmM5REVUakR2WVBkeUVuaFFGQjhkUGlhaFNFa3dZYm93RXJKOFBfRm01WGtEX0hGdGN2N2JyWWxiM09ZbEtjOGhVQTZaT0huNEFmVlgwQ002Y1FORDQ5d3ZmejZ6UHhVQTd0NVgyQ3VSaWw4a2RqZHFCWVlCV2hOSGpILVhTMFhQejg?oc=5): Entrackr · 2026-12-30
-- [TradeGo graduates to Hong Kong’s main board just as its growth cools](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1lPa2xLN2I4WDZqdDlpejVZcWhtSXRfMEVxSlczQ0ZFSEd6dHNPOU5uRzdRSkVaTW1JV1hGdFJYczc2NnNjVFZPamNHLWlGU1J1RXZTTEE5QkpxdE9JeHJTRks1MktTTjZNMno4MXVaYjdYZVRZdy1EZTRvUTB1c2cwc0tlaUlKRGxVLWZzUXNjWWRkbjVZU3V5RQ?oc=5): Bamboo Works · 2026-12-30
-- [Google+gemini+ai+models+cyber+intrusion | Tag | cfo](https://news.google.com/rss/articles/CBMijAFBVV95cUxQc2tNRGxaTTJjSk1zaC1jZW9QenZCdlBtNTF2UTNEeEZoeHpROHU3QkhlUnNNYmxfN2VLUnIxSGQwcmlPbWdJSmdvd2NaZDRmSkdGZ1NrazRSSWFKRHI5bl9zUWdjTlpRUGFkc0txSjNLRWluYnJPNVIzV2FEbUJ6WnN6WEwtSmNjbFJlRA?oc=5): cfo.economictimes.indiatimes.com · 2026-12-30
-- [CVA, XTX Chip Stocks Debut in Hong Kong: HK$973M Raised](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTGI4eC1NcGFqX0VtZlBORk1Sak8zNDM1UWZab1pQMkNza3V4V2ZqZGxJaHZsN05pekZFTEtXRXo3Z3I4MVJmZTRxUEJtNGExTGJBMUNQclhtbUV6Z0I2QVFKVnFVLVAzLTFOUjhiM2luTXdJOEl1eC1YZVBKcFYyMzhuREtVRHhLd1M2bDlVUGdVTVE?oc=5): shattered.io · 2026-12-30
-- [Edgewater Wireless Appoints Jing Peng as CFO](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWU1SZmtyQU51NDJmMHF1OVJmd05DWEdmLVVrNFp1Q1duYkxGT3RncFhRblQzdkFhMF9ZVDdJMUhEZktpQ2VORUJPdmlIQmp2ZGp4Vk5vZzVmdGVqVVJiVkFheXFBZTZNNDRtVjFuelcyY2hsNFBLTll5S1JuRWo3di1OUm8xUUN3M2dpOA?oc=5): StockTitan · 2026-12-30
-- [SCB X stock: New CFO appointment takes effect January 1, 2027](https://news.google.com/rss/articles/CBMiugFBVV95cUxPSjhpc1RENk81eGhyaVEzTTQ4MGF3X1kxdkRJUkxPcDhRNjZXX1JreFJfb04tRGhIRVNWRm5IUk4yU002RXBHSmo0dXlfdjdWNldwZ0xJeThMaXNqMEM2aGxmX0hIMV9WbFAwcDVBc2hybEdSc0hkWkpNdmxaSFZrdUpkQk5WaGJlVnpIV2pJb2prUE9OdmZhYzJEbGlSR01TSGFva2tWTHhzb2lFd1dJM0dFSTY5N0ZPMmc?oc=5): AD HOC NEWS · 2026-12-30
-- [TPG RE Finance Trust Interim CFO Fox Awarded 30,534 Shares](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdmF0QlJZV01Kbk5LaDBhOElSQlU3YnRuclJxMnZfZGdfU3FQeFhsMlh5SzdPVGVXVzQ4dVdENHBfOE56ZWtvRVQ2ek9wcFNzRks5MTlvdFlqYTZULWhrWUxXcG8zZzdhbjJvTGlzQldDcldwWW1TM1VoVDdUMHBkM2xYRDA4Ymp0WWVJcF9sQnJ0SHBNRHVjZkF5NUtsN0k5VE0tQS03Vm8xVXZ6NGRYdy1zdXk1NFpXcmc?oc=5): StockTitan · 2026-12-29
-- [From Firmus Debacle to CXMT Blockbuster: Asia’s IPOs of 2026](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaklyY1dTaE5yNTlRWXFNTm4yelFSMWNyemxudnFudTJDNjh4UU0wZ0hSVWRndlMxOTAzQ21oQUF3d29uVDE5MWM3R1F0TGh5R0NpZ3NHeEw2VWs2ZERTcDBBY3pzZXFNcC1Ya0lCWUdackl3X3BmZG92UWZBdjVuWFVxc2FuZW8tTExWcUxqeVVESS00OFB6ZVppaFhjNGxCT1F6bUVYaGh6S1BXNk9R?oc=5): Bloomberg · 2026-12-29
-- [SureNano Science Ltd. (SURE) CFO Resigns; CEO Named Interim CFO](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZFU3bG0tRzh0ZFlvYUlTMDFqaGE3T2lfbjNsenRfeUlkd2ZGbTZTdkExbGZObm9YcU1NQ1Qyb0s0RmJ1R0F1RVdaaWlJVDFWemlTNnNydTBLMHotSE11M2ZmLVNOcG54RDZzbXpMTDB6RV81YnlERVBUcDNRWmtNRUROTkFSb0ZLUWFLNGtOOFYxbHlYdzNEbS03ZW80VXNFVUF5WTdDTVdNb2VTdzVhVW1hVzVKbmtsLU1Majhn?oc=5): TradingView · 2026-12-29
-- [“The Pricing Agent Needs a Kill Switch”: Taha Mandviwala on Building Trustworthy AI for Finance](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQclBjbzdXNXI4UDZvRlloWDlPVmJadU1ybUZJY1h0NHZHVGhlRy1sUzlSVGhORTlYbG8xR3VoZEY3ekhVQlRIRnhXZFBHTmJBRTF5OFVPZGRMWV9jOE5ac0NxMWpJVlFhSEVMSEVIODh3Skl5OTRiUDZLSUR1T1BZc0JMX05IZmNYTWVxLVJnNzJKZEwtLXpSbHBvaWl0bFJoczNUU09PbS0tSnZYNjFaWnlpNlFmVU5Y?oc=5): TechBullion · 2026-12-29
+- [Where African tech investors will put their money in 2027](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcmxIOFhnNEctYW9aNG02UnBLR1pGRWdQbm1jZWlzWnYwOWhlYzlMbUxSX0xWeVJ2TVF5UzdWR2hHZ216ZGdseGE3dmlBR1A3dEs3OC1VUmxuSEtTNEdyZGxfbFdLWXRDREkyWFd1eHREWFBEX1NYb2pRYS1sNWgyWldVYk5sOXBwclpRMFV6dUdmTjBZY2JnbXZvY1Eza1E?oc=5): CediRates · 2026-12-31
+- [Saudi Arabia Startup Funding 2026: $1.97B Raised](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Xc3V4QVdUTHZYc3djVHJfR3djeDlXcHNWb21yUnRFcGNaRml0VnVtX2NfX1MwQnNFZ0xkSjJYbU9oNm9IekFEaGQ4Um4wLWNMamROQ1l3T3NvaFdhRHk3QmdR?oc=5): Arageek · 2026-12-31
+- [Navi Raises $200 Million from Prosus and Elevation Capital Ahead of IPO](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTV9Vb1RpcV9CS3FCcGwydW15ZVNXTF8xNGdRV3picHNuampsS3FON0tRNlJpeWtReF9EQlB2a1A4RnFMN1NGanJsVUZuZUxKSEhJMHJ5RDVLVHBSQW5heDVjb0stYVhoYkZFbDVIWEFLdk1mRjIxLUZRRUhGS1hhZ0hXTdIBgwFBVV95cUxQTV9Vb1RpcV9CS3FCcGwydW15ZVNXTF8xNGdRV3picHNuampsS3FON0tRNlJpeWtReF9EQlB2a1A4RnFMN1NGanJsVUZuZUxKSEhJMHJ5RDVLVHBSQW5heDVjb0stYVhoYkZFbDVIWEFLdk1mRjIxLUZRRUhGS1hhZ0hXTQ?oc=5): Ventureburn · 2026-12-31 · _IPOs, Funding rounds_
+- [From CargoX’s $250M to Sarwa’s Series C: The UAE’s Defining Deals of 2026](https://news.google.com/rss/articles/CBMimwFBVV95cUxOY29TM0llb1lCN2ZjZVhBMVY2YV92V3J6TUJMd0RLVkhWc1FFZHItM0FBeGg3aFJlQ0d1dGhSaUg4NXFnTjVVQ1dTNkxUWEtfdnVkMG1HcEdKaVZBLU9SQjEzSzd4N2dOTzRzM2lhRFRqcGJMWE9ONVNxSGZ2MU1Cb3QydFdBdVZubkVHQnVhMUJ1UFA4djV3X2NIRQ?oc=5): Arageek · 2026-12-31 · _Funding rounds_
+- [Chipone IPO: $750M Shanghai STAR Market Filing](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXAzcWQ1ejBhdVkzdzU1c1FFWGhCa1pOTmtFcXZkajRpQnZOTkluY3hyMHduRnU1WTlEWElNTHR4Sm56UVVZNFluclNKcHVGTm91TklrWml4TWo4OVVLUEZXSGY2VFVnS3VrMTc3eVZzQlBKSmNTWjgtODQyS1VYUzg2T1pBUGhyNWJ1Y21CaHJHZw?oc=5): shattered.io · 2026-12-31 · _IPOs_
+- [Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads Tech IPOs](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFpmajhlYTFhVnFLcTV4QzVKeXpma2VKaUJkQ2EtcmNzR3VKSzM3SWJVcWc1NnlycXNUeWhTTUJTVHlXUmo2Y0pVQzRtMHc0bl93Z2VVbFQxbTJYYmcwVDJ1dlVTX3BVQXZpcFNNX1EwaTVDSlpZbVgxQXZRVDQyUC1CLWs4TldKeGdYZ1JFVldIMDVlZWFmRTlJVERtOUdhMGxEV09qSVBSUEhfRGpCaWwyZl9qQdIBvgFBVV95cUxPbF9ZUnFKZUNHZnRYUjNNek5mN1hWRWtDc0tXRjJIZGZhbFkyT3M5NHgyVHgyVGxZWVpiMmdMY0UzdXZGZUV0ZEdZZDU2WUN3ZlRmTDd2V2JpYkVQRF9fdkwtdS1aMDk5WXR2T1U0VkE3V0ZNYjhTd2VoUGtXbjhHd25tZm8zS3QxOEx6ek1UNDlsVHc2SHNOMTlkX0lOR1BfTGNzOVYtSm9KMHdGYXdJWTZLZ1lXMXZuajlDNHV3?oc=5): NDTV Profit · 2026-12-31
+- [NTPC Director Finance & CFO Jaikumar Srinivasan To Retire December 31, 2026](https://news.google.com/rss/articles/CBMinwFBVV95cUxOYXFWMnJSdkNXaTFLZ1RDWmxtbkpBUGNQazJPZGQ5S3M4RThGa1dmS0RNR0RVTE9LbUlqM21BZnkwVjNjY1o1MnlqeGh2VGZCOU5zWUdhdTJTWmVGTm51eEVZT29DVmdtSktOSTV4a2FVWTE4QWp1bFVBUzhaOFRPbFM2cVpmSndGUHBpV2dDUktWUUw3RWpSaDZ2MnZWWkE?oc=5): Sahi · 2026-12-31
+- [Fortinet stock: CFO outlines AI investment and cyber defense strategy](https://news.google.com/rss/articles/CBMiywFBVV95cUxPZi1WVk1KVVJadWh2RUxTQWozazBJT3NEZy1vSFZhSHVVdFdoMU83ZE9ZMndCc0stZk12UEQtNFl5elVsaEdLSmRSUFdfSml6aDhWME80SmVkZnB5aXFoSnZFSFV3WFcxNm1wdGJ0RTVlaERWLUsyazVzNlJXRUFBTzlIVWpWa3Y5c2R6WkdVV1pETjM1ZjhJUGVEblJpQ2YwRVprb0Z3emUzakktTV8zanIycXRlYWh0el9MNnpBdEN0LVJFY1E2bmJQaw?oc=5): AD HOC NEWS · 2026-12-31
+- [Padmanabh Industries MD and CFO Resign From January 1](https://news.google.com/rss/articles/CBMiekFVX3lxTE5jdkV4ZXZTc2FJRGZjQ0dXN3A5RmlFN0NKdmhTZ1pKWmVDYkdIbm5zUXlCT01vdktyOUwyR3dJVjdaUGtkNi02V21SNWVUa0ZMc3VDLUJiNTdWSVE4N0ZDRks1Y3puRGV6eFBuYlltc0FBZEdrLUN5TUxn?oc=5): Multibagg AI · 2026-12-31
+- [KMDA: CFO Chaime Orlev leaves Kamada; interim finance head named](https://news.google.com/rss/articles/CBMigAFBVV95cUxOa0JTdWFTRlhjeklidXltTS0ySHMxbWtmZkxqd1NKVTRmSHBNWjVKdEc0TFg2Q2M5X21ZYlBZQ2hWdjF6ek1CSy1YVGVjWU1VR05MX3dNS253S2JoX3BFaUlWOFlPcjdPVndDMHcxSEpkcTN2RVRPbThucGxhV2hzdw?oc=5): Quantisnow · 2026-12-31
+- [The 10 African startups that raised the most money in 2026](https://news.google.com/rss/articles/CBMib0FVX3lxTE5iQVA2YXk3TXdFUkprT19qS2ZQU3VQOWlpU3ZVbjFKZml6Q2JpNkN3cGo2RTRRVklOYXRwbXVhN09Ed3VYblhsem1rM1QySjBjekxJT1JCT3JHRW9leGN6RVA1UEFiYU1fT2NMVERnRQ?oc=5): Condia · 2026-12-31
+- [Flipkart Group CFO Sriram Venkataraman to stay on, months after exit announcement](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa0RRNEJCUXBfY3VrT2JJLThLVHZaNWgxSjhrMHJVNjlJaEFkMUhFVEVZak4ycEtIazNDS2N6S2NDMWlrLUFTTXY3cVNxa21HT2laTnNRNU82QnE5NXJKcE1obU1ESUNEZDZaek52WHcxWUlqNUM5VmFoREtDSVktYUR4bi1LeDRYTUdsYWxvN09md2l5cFVpU0VLYURyTklnQ09xNWpiUkcwWHVpLWRuOXVyTS1uNmpaSkZnRjRGczNIWWtiX3JocTVUYTYxSE5xY2dkYWxwOUpiRG960gHiAUFVX3lxTE5vbUs4S3FsbzFObnA1RFpBWlY3V2Vya3VyaTdQbFhOVDV4SjNGTDY3cWFqdWtFQW1QNTNnWGlpRGdiVWZ3WGtZUnRwLUJEc0FNT2lHY08tbGNEazEtQXBQa3h6RFV4dFUwUG5RbzRqOFJDLWpYeGxTTFhLLThUejlvZldzNERUcjduSnlSMmRuLUtVSHpFWGFuVEJTV082dk9wbVNDN21ya0Z0a1JrZk1WZVJOZG5YMHdhM281YVRuakF5cjY5MFVmTTRLb3VrX0xMVkc4M0tCcWNiZG9WV3FQTlE?oc=5): ETHRWorld · 2026-12-31
+- [Algerian Startup Fund to Nearly Triple Capital to $53 Million](https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjNxNTF5R3cxdmtBNURDVF9qSUZIOTJDS0V0TmhQLUVVcVJvUE5POHVDQVhBNnlDU255MG1RYmtlNThvQmE5bWJOZnYzNkpvV00tdmJ4UFVvUDBCQ2ZFdkVKdjg1OV9mSGUyTHExaFFzRnBZdXJRcmJBazdmTE14UXkzNGkzcnR0RFdoMVIyTVl0VWtkVXhn?oc=5): CairoScene · 2026-12-31
+- [2026 IPO Flops: 10 New Stocks Plunge Up to 86% Below Issue Price](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRTBzNmFRX3Z1T0hmTTY4MmxiVTNvUHo1bzY2ZEFDTVU0bHZPYVJCS29NYUNLOFRtSjFjZkh4Wml1WEZESG1aODFZMTZNcTFKekMzcDFiRVNHaTM4QWRfWW1IOTZxZVdEdUlxM2RHV1dFYTBHRmluRE85ZUFqLW44V1J6bFBsSHRxXzlTLVpoT1ZoVDQ?oc=5): FlipItMoney · 2026-12-31 · _IPOs_
+- [AI to reshape India's tech, GCC landscape in 2027 as focus shifts from experimentation to business outcomes:..](https://news.google.com/rss/articles/CBMilgJBVV95cUxOODUtN0J3cTZZNy1neHI5Q1owU2hZdWhWTEhDWDRZX0xpclA0M1BSX0xkLVE2d3JONXZNZURoUXFieUhQbU9ocGdzWW01MkphRTVuNFRPRUd3aFFEYkd4TkhpVXBmT0REUEh2cENuak1qUkh6ci1Rek9HekhIS3JlWFhxNElDRktTWHRad0NTZUltQjVNM2tqdC02R0twc3hIWmZLMEt3ZjRRbG92S2dMc2hSRDdiNTV6c2RTV0ZOYTBFMjZXU1RHcENJMTY5QjdMOEVDajgzWTJrVmt1dzlrUW5XSzVIUXoxMW1vV2FuYThGVldiYVZjUEo0Q2RJT25QNC16WWp5UEh5RU9YTUJmdC1aMFlkQdIBmwJBVV95cUxOVzlGblVYQk1BN1d2dkd3ZUdXSEFzcGQ3QVdBZklMeFoyc3B4ZGNBZDBEREktQmRzckcwMktDYS1DWFJmY3doOXlXYTNGVVVtb3FYR09RbTJ0Y1ZwdDdOX2wycUhud01DY3NsZ0RBMkxDUTFLVktXMmZjTVNaQ2hEQVlvY0d2MEpxdzIzT0s0My1fUG9hMGdZcjgydVNrczMya05iYkZjMkdad2VIeUREVkZ3Tjhudk1tVlVIUG5MS1hNVXZtZXQ4ZVJwVlVrZzIyMl9SUmZLVnFPR1d3NG9QQnRkVTlSUldNOXlkbVRHRXh4R0U0c2thdGJiUHBKaW8yNFdhZkdxcERVT040bE9LelFKY1QyNWFIbThN?oc=5): cfo.economictimes.indiatimes.com · 2026-12-31
+- [FinTech funding 2026: Five investment rounds across the industry](https://news.google.com/rss/articles/CBMipAFBVV95cUxNU3pTeC1tOXlEdVpzajV4R2pEWGdzenlWUGRHZFBuMGxSak9iVDNQQWNMODRlS3dMZEpWSVViNXNHanRxSVktRHdON3NOWUoxajBkNXNCMWpESnY1QS0xWXNmRzNtOWQ3VkNiYmFrWHpQTkwyUkVzdXI4NWp1Zi13WUZ6VEZtU0c0TzVNYWlPRVVfenZFUUR0Z3ZjWEVCVG00RkFNMg?oc=5): IBS Intelligence · 2026-12-31
+- [Best CFO Events in Silicon Valley in 2027: Raising Capital, Selling a Company and Meeting Investors](https://news.google.com/rss/articles/CBMiY0FVX3lxTE16YnBaVE5FY1hDZnNTa3J4NHlLbDZvVEs3TndsdXp1aU1IUUZDUTFLTzhsZnk2VjRYS1JIZ1R4TXo5eXp6QUFzMU9hRkhQTUVYd2lzekFSNDNuSFJuRE1BT0lkaw?oc=5): Grit Daily News · 2026-12-31
+- [2026: Top five fintech funding stories of the year](https://news.google.com/rss/articles/CBMipwFBVV95cUxNN3JpN2gwempaTUFfVzNPX1ZERC1heHdaQVVmak05X3FtR084ODBLWl9XeG1tcDY4X1hQRkpXamVfQVRCUmltUEpWLU5obUpodmp1T2ZUa0p3SmY1VUR6b0lBQnp2LTIyVDRNVGI4dGFMUl9GanpxdHhOdnZsdkROOE4zNGlHdkNBRHE3dkgxUVVUbUVuSEdneTJQSFVXWjU4YlhiN0R0VQ?oc=5): FinTech Futures · 2026-12-31
+- [Flipkart’s Sriram Venkataraman to continue as group CFO](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWxZaUVXZ1l5NlZUNlJRTjhDVFB3NUpwb3BlQ2t4Sy13UkswVVY5WDV2T2FLZ2plUFhiS0VpVWtZVnRfRFhoazF4SUtNUmZ2cndmQ1FGZjl2ZVpmWkVWWVp4ZnFHaUZWVW8wZkt2bHVGN1ZhX01MU2pMcTlKSEhsY3BvVWMtT1hJWEJzcXpsMlZ3SjdObUt2ZVl3b0NLSkstUk1vX1I1bzFvbFdzUXlBN3ZpanBhX0Z5YkJQRW5YejlrZ9IBxwFBVV95cUxQbEluTkd3NjdUT0trdEhCdE5IMHh5dmlIMFF5QlpTVzBuakUwaDRtVF83cTRudnhrNnpnQXZhRHR6VWFtYW80UVpZdDJGRlhYV0FtUWttUEs4a2RhX01HbXlfRTFza2ViX04yNWlBNUZsOWQxNEJtMl9sNHNheTA1RmJKS1VsM0RvX1ZQR2xJaEh4cU8yTGJRTFhqXzVydEdma1ZiazRaQ3lHZVpiXzdxSzdGaDVTUGRqQi1WRzlrUHdpT3dJZ1pj?oc=5): The Economic Times · 2026-12-31
+- [Indian Fintech Navi Raises $200 Million From Prosus and Elevation Capital Ahead of Planned IPO](https://news.google.com/rss/articles/CBMiugFBVV95cUxQb0ZuTkhUakN0RDBGWE9jOUFER1NoblFPbm9nZElwaERoSXFVUG9pZ25qWnBzNG1PTm5wQUM3MmVDQVp5cmlLYjQyOGlVZ0VnMEpsdTFSV3hvcU5NS3o2bTFWSUVSb05RTzRfcHZvZXdQOGhwMmRjNElEMTZGWDR0eGZOeXlvQWRIei1KLUczMmlscjg4TnlQa3dleC1YcDE4TFd0WmgtRmdIV2hQUmNEdDUwVV9yeFlwUmc?oc=5): HedgeCo.Net · 2026-12-31 · _IPOs, Funding rounds_
+- [Tunisia: Taysir Microfinance’s IPO Oversubscribed 18.42 Times by the Public](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbURndUVlM2VZQndZbjFoTFBVZ25nbWhDLTBEWlM0Ui1QLVp4RmJmWTlMRm5nelhtN1FpLXNobFZxVTZXSlpYc3BldEVjUUZvMHR4cENzeE4yb0RYRmR5VVVBWnJWYXFCdXFZQXVXMmRZMkRCdWdIMG1CRlViWTkyM29qMjc1dU5WU2pINkdXWHdIMUxtdFFGaG4tY2lPRVpIV3hlQXVsOUV5anQ0X29Xc3M1VnVhVTlGMGhF?oc=5): Financial Afrik · 2026-12-31 · _IPOs_
+- [Who is Sriram Venkataraman? Flipkart to retain him as CFO months after quitting Walmart-owned giant](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR08zRERRYWNOMmVyQXhrV2E4eTZoZzBDbS1WU1BuRVZ1QnBJTWJKcTZqRzNZVW1tcGtsUWs1T1FhejJ3ZlBVc29fWHNEN1dVNHgyUnBBVHhCX2JUdU02RmpOSWE5ZnpTckItalJ2UlVYc0wwQjVDS2xhRWdIYUZmdll5U3hlcmNNbkdjZGJJdDlzU3JRSFpFMnJLZWxlS0lqdl9rcU9tMjF5cXRCcGlJLXcwcEg4UnpJTmJPZVE1MmFzeC1yWlQ0Ul9pN0w3V3Y3b1RSYVk0WmhGY3A2VjdmNXlwZ2pXWHpEUDBsb9IB8gFBVV95cUxOd1BEZzI1bDBVbTlMRUtfa1NReDdISDJtUEZiSklnNWZkazBobXQ4VEVOYjNobGR4X0pJTHh6UmUyclEtdl9EX19EWmdFR1pMbjZRNTlXUmR3WENlZlRLVURTTmVUVXVLZThQUEpLMmJuWWVjdE5tYUZnNExXSW5INHU4OHZSbnRESXkyZGRHM2x3UURURjRBOFJEV2toNkIwdXI4LXlQUWdHb3B0VmR1UUEwejlWVVdNang3VXBscE92Vmd6azhHQlZFdy05ZkRhdlRWckFGX2FGcGZCeTl5dWZnaW5uYUhuWUZDT2hFdi1rQQ?oc=5): Livemint · 2026-12-31
+- [Indian economy resilient amid global uncertainties, but geopolitical, AI risks persist: RBI](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZFRZd25XeXZYTEtWQXM4Rm0xYjNYU21LQTdmSTlSWEZpM0NQQ3JaSnBrcy1tZ2tXNDdmdHBNM2RyX2hncFdpd3FHMWVCOHBDcHg0VU91WFIzRWdBQWI2eEdQTnpDbWc4Nkdpd1Fzc1haWG9uR3hvVXN2SFRYaHczXzA0OGtleEt6d25XOUZCUmlMbWRlQ0tEMzRpQmhlM1VIdENnTWhDcUs0MElTUTJWeVRPbTgtRFNaaXFINy0yYVVUVFdaZ1h6U19SR0l2OUVGa21VZnFCV3lhaHQxODlBckY0WTZBZUHSAewBQVVfeXFMTk5xWEotWlFFQ2JNeGNscWZObElUTUxtSG8tSzFreDdXbG0yaGEtTjEzWW1QTXhJWUljNjFoVlJRN1RaMER0dzlKbVlTdmw5d2ZKR0ZFVm02YlBiM0ZEekt1UFgwNl9RREh2ZlNsSDhoLXNGSi1HLWxSQTI5SEJ6UlpyZ2w1MXNGdGxXZDFWM2lBamdGXzF3c00zWDRUaUtuQ1F6anNKakJTRlhNUGg0a1I3VjVoU3k0ZFpmODJETVBCazRYdDByVk1PZ3V5cy10dUo0OVNRb21Yd0lQUlRJOHQzc0NkaDZzaVg4VWU?oc=5): cfo.economictimes.indiatimes.com · 2026-12-31
+- [Walmart brings back Sriram Venkataraman as Flipkart group CFO](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnpFMDc0QXNLTEtEcWI4a1NNZ2wwcVNQZkhvUEI0WkQ4VXJzanI5Z1Q4aTJmNHQxa25XTkpIclBpOG56cmRsMGpvaFdtbjN4OUZZS29XR1hfQjcwM0ZJYm5LT0pkSnlRcUl2S2hmNUo5SmNUNGxPVTJLQlExb0s0NVVuZ2xDeGttcXVDR1NneXQ3Zkl3WGpYNjdCTEtoRXpyaTFDNnNIX3ZIQjFhanVqUWNWYzQ3S3k0WlNwUzM1UVltZG9N0gHKAUFVX3lxTE1pUXZuU3E1d29kUngzYTFWS0loV1dWa1Y2MG5xUEtEeWp0dER1b2d1dkRUVDVwWDEybmdhcEdtVjdFRG5WMkNhaks2WWJtTGE2Y2Z2elRKSFgtekw5QUt2V0FyeklNYUhHVVRVd09LVXIwd01vWnNNUktYeGdmNjlpLUQxZFhCNnFSRnRDNWI3ZFU3d2ZySUFtTTI4ZW1vOEpKZHU4RlBSOEVieXhMSHRzUWFrMXgwYV81V0szOU1VMjRpWmNMZE1XOXc?oc=5): Moneycontrol.com · 2026-12-31
+- [Domestic funding cheaper as hedging costs push up ECB rates: SMFG India Credit CFO](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVWVyWHQ4UllETzV0b2dpNnNlcDlOYk9iQ2JGTkpXdXY5ZXdMenI3NHpQTWZBaWE5Z1dUdUlHOThLYUt4QXVEWW5Eb2ZoUkVxMFlXM2VibDVuNDduMkIxUG95QzY0eUMtZGxRc0Vfc2M2Nlo0a3U5aU5fLXVCQzhEN3NCR1VNeVdOZGJFT2QwZWZvM1ZlZ0pOUU1LRzYxbk9JQVNsc3pNcmZwSnQ0Tll1QnRXWktHdHBONGRNckVvNF9SOVlOZUU1VVhnSXZlZl9rTzlBYTdPTHc2V1d0UUtfd3hfQXhzMk1XUUxR0gHwAUFVX3lxTE9rSkRYWTAwN0FIbXRabFptVHN0Q1VvaUhrLUJlUndBXzB0TmZsdzQzc3pMOXI1NFE3Y0MzUmo3WU5LT0hqbDhtQk9EQ0RvTDdOLTl0RWtUQ3ctd1drT0kwSFIyWUZpZ0tTN24zRHh3NWRoeUl2REd1a05RWEZqQS1mcHYySm1xTk1WMEJ0OFh4ME43RzFWVG93TS1qTlVZalcxSXFGS3RZTUZJTnoxeUlYYWVjTXBCZDhONnhhREc3NW1OQms2UEpTZUtLd0w0NjdHM2NLUllPZ24zUEdhVnQxb1A0MHcyR2VqSVk5TlpmXw?oc=5): cfo.economictimes.indiatimes.com · 2026-12-31
 
 ## Source health
 
 - ✅ **SEC EDGAR**: 25 matching filings
 - ✅ **Market data**: 16 tickers
-- ✅ **News feeds**: 103 headlines from 7 feeds
+- ✅ **News feeds**: 93 headlines from 7 feeds
 
 ---
 *Generated automatically by [fintech-signal-tracker](https://github.com/adij26/fintech-signal-tracker). Public data only. Not investment advice.*
