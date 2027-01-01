@@ -401,5 +401,18 @@
   "Real-time payments": 0,
   "Regulation": 0,
   "Stablecoins": 0
+ },
+ "2027-01-01": {
+  "AI in finance": 0,
+  "Agentic AI": 0,
+  "Close & FP&A automation": 0,
+  "Embedded finance": 0,
+  "Fraud & risk": 0,
+  "Funding rounds": 7,
+  "IPOs": 18,
+  "M&A": 1,
+  "Real-time payments": 0,
+  "Regulation": 0,
+  "Stablecoins": 0
  }
 }
